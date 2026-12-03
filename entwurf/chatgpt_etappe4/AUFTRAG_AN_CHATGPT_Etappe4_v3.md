@@ -65,7 +65,7 @@ Wie in deiner letzten Version (Stempel „ZUGRIFF“, „UMSCHLAG 4 · ETAPPE 4�
 **AUFTRAG**
 > 1. Gehört der Knopf vom Tatort zu Lukas’ Mantel?
 > 2. Was passt an Lukas’ Aussage nicht zum Befund?
-> 3. Welche Figur ist der echte Goldene Nikolaus, und wo befindet er sich?
+> 3. Welche Figur ist der echte Goldene Nikolaus?
 >
 > Melden Sie Ihr Ergebnis der Dienststellenleitung.
 
@@ -100,10 +100,10 @@ Ein Foto oder eine Abbildung eines zerknitterten, karierten Zettels mit **handsc
 
 ```
 A → Grete (8.000)
-B → Sammler Düsseldorf
-C → Antikhändler Bonn
-D → Kleinanzeigen
-E → bleibt, wo sie ist
+B → Sammler Düsseldorf (8.000)
+C → Antikhändler Bonn (8.000)
+D → Kleinanzeigen (8.000)
+E → Auktion Brüssel (8.000)
 ```
 
 Bitte achte darauf, dass die Handschrift gut lesbar ist und jede Zeile exakt stimmt. Wenn der Bildgenerator die Schrift verhunzt, setz den Text als handschriftähnliche Schrift per Code auf ein Zettel-Bild.
@@ -120,8 +120,8 @@ Die frühere Seite **„Inventar Hütte 17“** (Engel, Hirte, Maria, Josef) und
 - [ ] Der Abdruck auf dem Kopf ist E **per Code gespiegelt**: Extra-Ast LINKS, Blatt RECHTS, Wurzel RECHTS.
 - [ ] Ungespiegelt sieht der Abdruck **genau wie A** aus, gespiegelt **genau wie E**, und wie keins der anderen.
 - [ ] Die Vorderansichten A–E sind identisch.
-- [ ] Notizzettel exakt, besonders „E → bleibt, wo sie ist“.
-- [ ] Auftrag Frage 3: „Welche Figur ist der echte Goldene Nikolaus, und wo befindet er sich?“
+- [ ] Notizzettel exakt, alle fünf Zeilen mit „(8.000)“.
+- [ ] Auftrag Frage 3: „Welche Figur ist der echte Goldene Nikolaus?“
 - [ ] Kein Pfeil und keine Markierung am Abdruck, kein Hinweis auf „spiegeln“ irgendwo im Text.
 
 Und sag mir zum Schluss: Welche Figur ist die Lösung, und woran erkennt man es eindeutig?
