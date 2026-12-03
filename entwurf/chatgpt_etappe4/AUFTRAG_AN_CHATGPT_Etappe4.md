@@ -2,21 +2,15 @@
 
 Hallo ChatGPT! Ich baue ein Krimi-Rätselspiel für eine Freundin. Du übernimmst **nur die Gestaltung**. Alle Texte und Bilder in diesem Paket sind fertig und Teil eines Rätsels. Bitte lies die ganze Datei, bevor du anfängst.
 
-Im ZIP-Paket sind diese Datei und sechs Bilder:
-- `abdruck_kopfhaut.png`
-- `zeichen_1_engel.png`
-- `zeichen_2_hirte.png`
-- `zeichen_3_maria.png`
-- `zeichen_4_josef.png`
-- `zeichen_5_goldener_nikolaus.png`
+Im ZIP-Paket sind diese Datei und sechs Bilder (`abdruck_kopfhaut.png`, Zeichen Engel bis Zeichen Nikolaus). **Die Bilder sind nur schlichte Vorlagen für die Anordnung.** Du gestaltest die Zeichen schöner neu, nach den Regeln in Abschnitt 5.
 
 ---
 
 ## 1. Die wichtigsten Regeln
 
 1. **Texte exakt übernehmen:** Wort für Wort, mit korrekten Umlauten. Nichts weglassen, nichts ergänzen, nichts umformulieren.
-2. **Die sechs Bilder unverändert einsetzen.** Das ist das Rätsel. Sie dürfen **nicht** gespiegelt, gedreht, beschnitten, verzerrt, umgefärbt oder neu gezeichnet werden. Nur gleichmäßig skalieren ist erlaubt. Bitte **nicht** mit dem Bildgenerator nachmalen, sondern die Dateien per Code ins PDF einbauen.
-3. Die fünf Zeichen (`zeichen_1` bis `zeichen_5`) müssen im Inventar **alle gleich groß** sein.
+2. **Die Zeichen gestaltest du neu (Abschnitt 5), aber die Anordnung muss exakt stimmen.** Das ist das Rätsel: Der Abdruck muss das **exakte Spiegelbild** des Nikolaus-Zeichens sein. Deshalb baust du alle Zeichen per Code aus denselben vier Bausteinen zusammen und spiegelst per Code. Nicht jedes Zeichen einzeln mit dem Bildgenerator malen, sonst passt das Spiegelbild nicht mehr.
+3. Die fünf Zeichen müssen im Inventar **alle gleich groß** sein.
 
 ---
 
@@ -79,7 +73,7 @@ Große Überschrift: **OBDUKTIONSBEFUND**
 > **Besonderheit:** In der Kopfhaut ist ein deutlicher Abdruck zu sehen: Der Gegenstand trug an der Schlagkante ein eingebranntes Zeichen. In der Wunde feine Splitter von rohem Eichenholz.
 
 **Karte SKIZZE DES ABDRUCKS IN DER KOPFHAUT**:
-Bild `abdruck_kopfhaut.png` groß und mittig einsetzen (ca. 12 cm breit), **unverändert**.
+Den Abdruck aus Abschnitt 5 groß und mittig einsetzen (ca. 12 cm breit).
 Darunter klein: „Maßstab ca. 3:1 · Zeichnung nach Fotodokumentation“
 
 ---
@@ -92,15 +86,15 @@ Große Überschrift: **INVENTAR HÜTTE 17**
 **Karte**, Text exakt:
 > Aufgenommen mit Hilfe von Hermann Pütz. Heinrich Brauer hat alle seine Figuren aus Eiche geschnitzt. Der Sockel bleibt bei allen roh, also unbemalt und unvergoldet. Unter jeden Sockel hat er sein Zeichen eingebrannt: sein Monogramm HB, dazu einen Stab, drei Punkte und einen Stern. Bei jeder Figur sind sie anders angeordnet.
 
-**Tabelle** mit den Spalten Nr. | Figur | Zeichen unter dem Sockel | Verbleib. In die Spalte „Zeichen“ kommt jeweils das passende Bild, **unverändert und alle gleich groß** (ca. 4,5 cm breit):
+**Tabelle** mit den Spalten Nr. | Figur | Zeichen unter dem Sockel | Verbleib. In die Spalte „Zeichen“ kommt jeweils das passende Zeichen aus Abschnitt 5, **alle gleich groß** (ca. 4,5 cm breit):
 
 | Nr. | Figur | Zeichen | Verbleib |
 |---|---|---|---|
-| 1 | Engel mit Laute | `zeichen_1_engel.png` | im Regal, unbeschädigt, keine Spuren |
-| 2 | Hirte mit Stab | `zeichen_2_hirte.png` | im Regal, unbeschädigt, keine Spuren |
-| 3 | Maria | `zeichen_3_maria.png` | am Samstag um 16 Uhr verkauft, Käufer unbekannt |
-| 4 | Josef | `zeichen_4_josef.png` | fehlt, laut Pütz „wohl verkauft“, kein Kassenbeleg |
-| 5 | Goldener Nikolaus | `zeichen_5_goldener_nikolaus.png` | **fehlt** |
+| 1 | Engel mit Laute | Zeichen Engel | im Regal, unbeschädigt, keine Spuren |
+| 2 | Hirte mit Stab | Zeichen Hirte | im Regal, unbeschädigt, keine Spuren |
+| 3 | Maria | Zeichen Maria | am Samstag um 16 Uhr verkauft, Käufer unbekannt |
+| 4 | Josef | Zeichen Josef | fehlt, laut Pütz „wohl verkauft“, kein Kassenbeleg |
+| 5 | Goldener Nikolaus | Zeichen Nikolaus | **fehlt** |
 
 Bitte **keine** Zeile hervorheben, keine Pfeile, keine Markierungen.
 
@@ -113,11 +107,55 @@ Ein beiger Dufflecoat liegt ausgebreitet auf einem grauen Asservatentisch. Er ha
 
 ---
 
-## 4. Selbstkontrolle, bevor du mir das PDF gibst
+## 5. DIE ZEICHEN GESTALTEN (das Herz des Rätsels)
 
-- [ ] Alle sechs Bilder sind eingesetzt, **nicht gespiegelt, nicht gedreht, nicht neu gezeichnet**.
-- [ ] Im Abdruck ist das B **verdreht** (die Bögen zeigen nach links), der Stab steht links und die drei Punkte sind oben rechts.
-- [ ] Im Inventar ist bei Nr. 5 der Stab rechts, die Punkte oben links und der Stern unten links.
+**Hintergrund:** Der Holzschnitzer Heinrich Brauer hat unter jede Figur sein Zeichen eingebrannt. Die Tatwaffe hat beim Schlag einen Abdruck in der Kopfhaut hinterlassen, und ein Abdruck ist spiegelverkehrt wie ein Stempel. Die Spielerin muss erkennen, dass der Abdruck gespiegelt das Zeichen des Goldenen Nikolaus ist. Zwei Fallen (Hirte und Engel) sehen ähnlich aus.
+
+### Schritt A · Vier Bausteine gestalten
+Gestalte diese vier Elemente im Look eines **eingebrannten Brandzeichens auf Holz** (dunkelbraun, leicht verkohlte Ränder, handwerklich), jeweils einzeln auf transparentem Hintergrund:
+
+1. **Monogramm HB:** H und B teilen sich einen senkrechten Strich (der rechte Strich des H ist der Rücken des B). Die Bögen des B zeigen **nach rechts**.
+2. **Stab:** ein senkrechter Bischofsstab, oben eine Krümme, die sich **nach rechts** einrollt.
+3. **Drei Punkte** als kleines Dreieck: zwei oben nebeneinander, einer mittig darunter.
+4. **Stern:** kleiner fünfzackiger Stern, eine Spitze nach oben.
+
+### Schritt B · Zeichen per Code zusammensetzen
+Leinwand für jedes Zeichen gleich groß, z. B. 1600 × 900 px, Holz-Hintergrund oder transparent. Das HB steht immer in der Mitte.
+
+- **Stab rechts** = rechts neben dem HB. **Stab links** = links neben dem HB.
+- **Krümme außen** = sie rollt sich vom HB weg. **Krümme innen** = sie rollt sich zum HB hin. (Für „links + außen“ und „rechts + innen“ den Stab-Baustein horizontal spiegeln.)
+- **Ecken für Punkte und Stern:** oben links, oben rechts, unten links, unten rechts, jeweils knapp über bzw. unter dem HB.
+
+| Figur | Stab | Krümme | Punkte | Stern |
+|---|---|---|---|---|
+| 1 Engel | rechts | **innen** | oben links | unten links |
+| 2 Hirte | **links** | außen | **oben rechts** | **unten rechts** |
+| 3 Maria | rechts | außen | **unten links** | **oben links** |
+| 4 Josef | links | innen | oben links | unten rechts |
+| 5 Goldener Nikolaus | rechts | außen | oben links | unten links |
+
+Das HB ist bei **allen fünf** normal (Bögen nach rechts).
+
+### Schritt C · Den Abdruck erzeugen
+1. Nimm das **fertige Nikolaus-Zeichen** (Nr. 5) und **spiegele das komplette Bild horizontal per Code** (links ↔ rechts). Dadurch zeigen jetzt auch die Bögen des B nach links.
+2. Färbe es als **Abdruck auf Haut** um: rötlich-braune Druckstelle auf hellem, rosa-beigem Hautton, wie eine medizinische Skizze bzw. Fotodokumentation. Keine Wunde, kein Blut.
+3. Drehe es um ca. **10° gegen den Uhrzeigersinn** (schräger Schlag).
+4. Nichts hinzufügen, nichts weglassen.
+
+### Schritt D · Kontrolle, bevor du die Zeichen einsetzt
+- [ ] Im Abdruck zeigen die Bögen des B **nach links**. Der Stab steht **links** und rollt sich nach **außen** (links), die Punkte sind **oben rechts** und der Stern **unten rechts**.
+- [ ] Der Hirte (Nr. 2) sieht genauso aus wie der Abdruck, **nur das B ist normal**.
+- [ ] Spiegelt man den Abdruck zurück, ist er **identisch** mit Nr. 5.
+- [ ] Engel (Nr. 1) und Nikolaus (Nr. 5) unterscheiden sich **nur** in der Richtung der Krümme.
+- [ ] Alle fünf Zeichen haben gleich große Bausteine an gleichen Positionen (nur die Anordnung wechselt).
+
+Zur Orientierung liegen meine schlichten Vorlagen im ZIP. Deine Version soll schöner sein, aber **genau diese Anordnung** haben.
+
+---
+
+## 6. Selbstkontrolle, bevor du mir das PDF gibst
+
+- [ ] Alle Punkte aus Schritt D erfüllt.
 - [ ] Alle fünf Zeichen sind gleich groß.
 - [ ] Unten links steht „NUR FÜR DEN DIENSTGEBRAUCH“.
 
