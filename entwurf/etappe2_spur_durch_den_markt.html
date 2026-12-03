@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etappe 2 Entwurf</title>
+<style>
+:root{--paper:#f3ead8;--ink:#1d1f24;--red:#a3231f;--blue:#1c2b45;--muted:#6b6457;--line:#c9bca3}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#f3ead8;--ink:#1d1f24}}
+body{margin:0;background:#2a2d33;font-family:Georgia,serif;color:var(--ink)}
+.page{max-width:820px;margin:24px auto;background:var(--paper);padding:28px 32px;box-shadow:0 6px 24px #0008}
+@media(max-width:600px){.page{margin:0;padding:18px 16px}}
+.hdr{display:flex;justify-content:space-between;font:12px/1.4 "Courier New",monospace;color:var(--muted);border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
+h1{font:700 26px/1.1 "Courier New",monospace;letter-spacing:1px;margin:6px 0}
+h2{font:700 16px "Courier New",monospace;background:var(--blue);color:#fff;display:inline-block;padding:3px 8px;margin:22px 0 8px}
+.stamp{display:inline-block;border:3px solid var(--red);color:var(--red);font:700 14px "Courier New",monospace;padding:2px 8px;transform:rotate(-4deg)}
+.card{border:1px solid var(--line);background:#fffaf0;padding:10px 12px;margin:8px 0}
+.card b{font-family:"Courier New",monospace}
+.mono{font-family:"Courier New",monospace;font-size:14px}
+table{border-collapse:collapse;width:100%;font:13px "Courier New",monospace}
+td,th{border:1px solid var(--line);padding:4px 6px;text-align:left}
+.note{font:13px/1.5 system-ui,sans-serif;background:#fff3c4;border-left:4px solid #e0b100;padding:8px 12px;margin:12px 0}
+details{margin-top:10px}
+summary{cursor:pointer;font:700 14px system-ui,sans-serif;color:var(--red)}
+svg{width:100%;height:auto;display:block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="note"><b>ENTWURF Etappe 2 – nur für Jonas.</b> Das ist der Inhalt, nicht das finale Design. Die Optik kommt später einheitlich über ChatGPT. Ganz unten steht die Lösung (zugeklappt), damit du es erst selbst probieren kannst.</div>
+
+  <div class="hdr"><span>SOKO DOM · AZ 17-1205</span><span>UMSCHLAG 2 · ETAPPE 2</span></div>
+  <span class="stamp">VERTRAULICH</span>
+  <h1>DIE SPUR DURCH DEN MARKT</h1>
+
+  <h2>AUFTRAG</h2>
+  <div class="card">
+    Die Kamera über Hütte 17 hat nichts aufgezeichnet. Wir haben stattdessen sechs Zeugen befragt, die zwischen 21:30 und 22:00 Uhr jemanden auf dem Markt gesehen haben. Nicht jede Sichtung betrifft dieselbe Person.<br><br>
+    <b>1.</b> Rekonstruieren Sie den Weg der Person, die zur Tatzeit an Hütte 17 war. Prüfen Sie dabei jede Sichtung: Hätte es zeitlich überhaupt gepasst?<br>
+    <b>2.</b> Notieren Sie die Sektorkennungen ihres Weges in zeitlicher Reihenfolge. Ergibt sich ein sinnvolles Wort, sind Sie auf der richtigen Spur. Wenn nicht, prüfen Sie noch einmal alle Unterlagen.<br>
+    <b>3.</b> Wer ist diese Person? Wer hat gelogen?<br>
+    <b>4.</b> Begründen Sie für jeden der vier Verdächtigen, warum er oder sie die Tat begangen haben kann oder nicht.<br><br>
+    Wenn Sie das Lösungswort haben, öffnen Sie Umschlag 3.
+  </div>
+
+  <h2>LAGEPLAN · SICHERHEITSDIENST</h2>
+  <svg viewBox="0 0 800 560" role="img" aria-label="Lageplan Weihnachtsmarkt">
+    <rect x="0" y="0" width="800" height="560" fill="#e9dfc8"/>
+    <!-- Dom -->
+    <path d="M250 120 l20 -60 l20 60 l40 0 l20 -60 l20 60 l0 60 l-120 0 z" fill="#b8ad97" stroke="#6b6457"/>
+    <text x="310" y="168" font-family="Courier New" font-size="13" text-anchor="middle" fill="#3b382f">KÖLNER DOM</text>
+    <!-- Rhein -->
+    <path d="M760 0 C 720 200 790 380 740 560" stroke="#8fa7bd" stroke-width="30" fill="none" opacity=".6"/>
+    <text x="755" y="300" font-family="Courier New" font-size="12" fill="#3d5a75" transform="rotate(80 755 300)">RHEIN</text>
+    <g stroke="#3b382f" stroke-width="3" fill="none" stroke-dasharray="1 0">
+      <line x1="110" y1="90" x2="170" y2="300"/>
+      <line x1="110" y1="90" x2="430" y2="60"/>
+      <line x1="430" y1="60" x2="500" y2="250"/>
+      <line x1="170" y1="300" x2="500" y2="250"/>
+      <line x1="170" y1="300" x2="330" y2="320"/>
+      <line x1="330" y1="320" x2="500" y2="250"/>
+      <line x1="330" y1="320" x2="360" y2="440"/>
+      <line x1="170" y1="300" x2="360" y2="440"/>
+      <line x1="500" y1="250" x2="640" y2="140"/>
+      <line x1="500" y1="250" x2="620" y2="400"/>
+      <line x1="620" y1="400" x2="680" y2="510"/>
+      <line x1="360" y1="440" x2="620" y2="400"/>
+    </g>
+    <!-- minutes -->
+    <g font-family="Courier New" font-size="15" font-weight="700" fill="#a3231f">
+      <text x="122" y="200">3</text>
+      <text x="270" y="68">2</text>
+      <text x="475" y="150">3</text>
+      <text x="335" y="270">2</text>
+      <text x="245" y="300">1</text>
+      <text x="420" y="278">1</text>
+      <text x="352" y="385">1</text>
+      <text x="245" y="390">4</text>
+      <text x="575" y="185">2</text>
+      <text x="570" y="320">5</text>
+      <text x="660" y="455">3</text>
+      <text x="490" y="440">5</text>
+    </g>
+    <text x="20" y="545" font-family="Courier New" font-size="12" fill="#3b382f">Rote Zahlen = Gehzeit in Minuten im Marktgedränge</text>
+    <!-- nodes -->
+    <g font-family="Courier New" font-size="12" fill="#1d1f24">
+      <g><circle cx="110" cy="90" r="20" fill="#1c2b45"/><text x="110" y="96" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">S</text><text x="110" y="128" text-anchor="middle">Haltestelle Dom/Hbf</text></g>
+      <g><circle cx="430" cy="60" r="20" fill="#1c2b45"/><text x="430" y="66" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">N</text><text x="430" y="30" text-anchor="middle">Maronistand Nordseite</text></g>
+      <g><circle cx="170" cy="300" r="20" fill="#1c2b45"/><text x="170" y="306" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">O</text><text x="95" y="340">Domplatte (Straßenmusik)</text></g>
+      <g><circle cx="330" cy="320" r="20" fill="#1c2b45"/><text x="330" y="326" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">T</text><text x="330" y="355" text-anchor="middle">Domtreppe</text></g>
+      <g><rect x="472" y="222" width="56" height="56" fill="#a3231f"/><text x="500" y="257" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">H</text><text x="500" y="300" text-anchor="middle">Hüttenzeile</text><text x="500" y="314" text-anchor="middle">Hütte 17 · 18 · Krippe</text></g>
+      <g><circle cx="640" cy="140" r="20" fill="#1c2b45"/><text x="640" y="146" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">R</text><text x="640" y="110" text-anchor="middle">Reibekuchen</text></g>
+      <g><circle cx="360" cy="440" r="20" fill="#1c2b45"/><text x="360" y="446" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">K</text><text x="360" y="478" text-anchor="middle">Philharmonie</text></g>
+      <g><circle cx="620" cy="400" r="20" fill="#1c2b45"/><text x="620" y="406" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">L</text><text x="560" y="380">Alter Markt</text></g>
+      <g><circle cx="680" cy="510" r="20" fill="#1c2b45"/><text x="680" y="516" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">U</text><text x="600" y="545">Heumarkt</text></g>
+    </g>
+  </svg>
+  <p class="mono">Die Buchstaben sind die Sektorkennungen des Sicherheitsdienstes.</p>
+
+  <h2>ZEUGENAUSSAGEN</h2>
+  <div class="grid2">
+    <div class="card"><b>Zeuge 1 · Kioskverkäuferin, Haltestelle Dom/Hbf</b><br>„Ich weiß es genau: 21:33, da fuhr gerade die Bahn nach Ehrenfeld ein. Ein junger Mann kaufte Kaugummi. Brauner Mantel, große Kopfhörer um den Hals. In die Bahn ist er nicht gestiegen, er ist Richtung Dom gegangen.“</div>
+    <div class="card"><b>Zeuge 2 · Straßenmusiker, Domplatte</b><br>„21:41, das stand auf meinem Handy, als ich das Geld gezählt hab. Junger Typ, Kopfhörer um den Hals, wirft mir fünf Euro in den Koffer und wünscht sich ‚Der Mörder ist immer der Gärtner‘ von Reinhard Mey. Am Nikolausabend! Danach ging er rüber zu den Hütten.“</div>
+    <div class="card"><b>Zeuge 3 · Garderobiere, Philharmonie</b><br>„Um 21:38 fragte mich ein junger Mann mit Kopfhörern um den Hals nach der Toilette. Später, ab Viertel vor zehn, stand die Dame im Kamelhaarmantel bei mir in der Schlange, die kenne ich, die kommt immer. Um 21:52 hatte sie ihren Mantel.“</div>
+    <div class="card"><b>Zeuge 4 · Betreiberin Krippenstand, Hüttenzeile</b><br>„Ich hab um 21:44 meine Kasse abgeschlossen, da lief einer direkt zu Brauers Hütte. Jung, Kopfhörer um den Hals, die Hände leer. Ich dachte, das ist bestimmt der Sohn.“</div>
+    <div class="card"><b>Zeuge 5 · Passant, Heumarkt</b><br>„21:46, ich hab gerade aufs Handy geschaut. Ein Mann in dunkler Jacke rennt an mir vorbei und packt einen Jugendlichen am Arm. Taschendieb, hieß es hinterher.“</div>
+    <div class="card"><b>Zeuge 6 · Maronimann, Nordseite</b><br>„Kurz vor zehn, 21:55. Ein junger Mann, total abgehetzt, Mantel offen, der Kragen hing irgendwie schief. Ist Richtung Bahnhof gerannt.“</div>
+  </div>
+
+  <h2>AUSSAGEN DER VERDÄCHTIGEN</h2>
+  <div class="card"><b>Nr. 1 · Gabi Hennes</b> (Glühweinstand Hütte 18, Schuhgröße 38, kein Schlüssel):<br>„Ich stand den ganzen Abend an meiner Theke. Fragen Sie meine Kasse.“</div>
+  <div class="card"><b>Nr. 2 · Dieter Kowalski</b> (Security S3, Schuhgröße 44, Generalschlüssel, schwarze Dienstjacke):<br>„Ich war auf Rundgang. Am Heumarkt hab ich einen Taschendieb erwischt. Steht alles im Funkprotokoll.“</div>
+  <div class="card"><b>Nr. 3 · Lukas Brauer</b> (Sohn, Schuhgröße 44, eigener Schlüssel, trägt fast immer große Kopfhörer um den Hals):<br>„Ich hab Papa bis neun beim Aufräumen geholfen und hab dann die Bahn um 21:33 nach Ehrenfeld genommen. Ab zehn vor zehn lag ich auf dem Sofa. Mehr war da nicht.“</div>
+  <div class="card"><b>Nr. 4 · Margarete von Aschen</b> (Sammlerin, Schuhgröße 39, kein Schlüssel, Kamelhaarmantel):<br>„Ich war im Konzert in der Philharmonie und danach an der Garderobe. Mit Herrn Brauers Figur habe ich nichts zu tun.“</div>
+
+  <h2>BELEGE</h2>
+  <div class="card mono"><b>Beleg A · Kassenbon</b><br>DREIKÖNIGSWÄRMER · Hütte 18<br>05.12.2026 · 21:46<br>4x Glühwein · Bediener: Gabi</div>
+  <div class="card"><b>Beleg B · Funkprotokoll Sicherheitsdienst</b>
+    <table>
+      <tr><th>Zeit</th><th>Kennung</th><th>Meldung</th></tr>
+      <tr><td>21:28</td><td>S1</td><td>Sektor N ruhig, Maronistand schließt 22 Uhr</td></tr>
+      <tr><td>21:30</td><td>S2</td><td>Sektor T: Treppe wegen Glätte komplett gesperrt, Absperrung steht bis Marktende</td></tr>
+      <tr><td>21:30</td><td>S3</td><td>Rundgang Sektor H beendet, wechsle zum Heumarkt</td></tr>
+      <tr><td>21:39</td><td>S3</td><td>Sektor U erreicht</td></tr>
+      <tr><td>21:47</td><td>S3</td><td>Sektor U, Stand 9: Taschendieb festgehalten, brauche Polizei</td></tr>
+      <tr><td>21:58</td><td>Leitstelle</td><td>Streife übernimmt am Heumarkt. S3 bleibt bis zur Übergabe vor Ort</td></tr>
+    </table>
+  </div>
+
+  <details>
+    <summary>▶ LÖSUNG (nur aufklappen, wenn du es selbst probiert hast)</summary>
+    <div class="card">
+      <b>Der Trick:</b> Die Domtreppe (T) ist ab 21:30 gesperrt. Das steht nur nebenbei im Funkprotokoll. Damit fallen alle Wege über T weg.<br><br>
+      <b>Lukas' Weg:</b>
+      <table>
+        <tr><th>Zeit</th><th>Zeuge</th><th>Sektor</th><th>Passt?</th></tr>
+        <tr><td>21:33</td><td>1 Kiosk</td><td>S</td><td>✔ Start</td></tr>
+        <tr><td>21:38</td><td>3 Garderobe</td><td>K</td><td>✘ Mit offener Treppe wären es 5 Min. (passt genau). Ohne Treppe sind es 7 Min., er wäre erst um 21:40 da. Also ein anderer junger Mann.</td></tr>
+        <tr><td>21:41</td><td>2 Musiker</td><td>O</td><td>✔ S→O 3 Min.</td></tr>
+        <tr><td>21:44</td><td>4 Krippe</td><td>H</td><td>✔ O→H 2 Min.</td></tr>
+        <tr><td>21:46</td><td>5 Heumarkt</td><td>U</td><td>✘ H→U 8 Min., außerdem keine Kopfhörer. Das ist Dieter.</td></tr>
+        <tr><td>21:55</td><td>6 Maroni</td><td>N</td><td>✔ H→N 3 Min. (Er verlässt die Hütte um 21:52, der Kragen ist schief, weil der Knopf fehlt.)</td></tr>
+      </table>
+      <br><b>Lösungswort: S – O – H – N = SOHN</b><br>
+      Wer Zeuge 3 mitnimmt, bekommt S-K-O-H-N, also Unsinn. Das ist das Signal: Irgendwo steckt noch ein Haken, nämlich die gesperrte Treppe.<br><br>
+      <b>Die Verdächtigen:</b><br>
+      • <b>Gabi (1):</b> Zeitlich wäre es möglich, sie steht um 21:46 direkt nebenan. Sie scheidet aber aus, weil sie Schuhgröße 38 hat und keinen Schlüssel.<br>
+      • <b>Dieter (2):</b> Funkspruch und Zeuge 5 zeigen ihn um 21:46/21:47 am Heumarkt, 8 Min. entfernt. Echtes Alibi.<br>
+      • <b>Lukas (3):</b> Laut Zeuge 1 ist er nicht in die Bahn gestiegen. <b>Er hat gelogen</b> und war um 21:44 an der Hütte.<br>
+      • <b>Margarete (4):</b> Sie steht ab 21:45 in der Garderobenschlange. Über die Treppe wären es 2 Min. zur Hütte, also möglich. Weil die Treppe gesperrt ist, sind es 6 Min., also unmöglich. Außerdem hat sie Schuhgröße 39 und keinen Schlüssel.<br><br>
+      <b>Was es schwer macht:</b> Zeuge 3 beschreibt Lukas fast genau. Nur die Nebenbemerkung im Funkprotokoll entlarvt die Sichtung als falsch. Margaretes Alibi hängt an derselben Sperrung.
+    </div>
+  </details>
+</div>
+</body>
+</html>
