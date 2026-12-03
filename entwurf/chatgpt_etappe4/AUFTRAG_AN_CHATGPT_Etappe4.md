@@ -2,7 +2,7 @@
 
 Hallo ChatGPT! Ich baue ein Krimi-Rätselspiel für eine Freundin. Du übernimmst **nur die Gestaltung**. Alle Texte und Bilder in diesem Paket sind fertig und Teil eines Rätsels. Bitte lies die ganze Datei, bevor du anfängst.
 
-Im ZIP-Paket sind diese Datei und sechs Bilder (`abdruck_kopfhaut.png`, Zeichen Engel bis Zeichen Nikolaus). **Die Bilder sind nur schlichte Vorlagen für die Anordnung.** Du gestaltest die Zeichen schöner neu, nach den Regeln in Abschnitt 5.
+Im ZIP-Paket sind diese Datei und sechs Bilder (`abdruck_kopfhaut.png` und `zeichen_1_engel.png` bis `zeichen_5_goldener_nikolaus.png`). **Die Bilder sind nur schlichte Vorlagen für die Anordnung.** Du gestaltest die Zeichen schöner neu, nach den Regeln in Abschnitt 5.
 
 ---
 
