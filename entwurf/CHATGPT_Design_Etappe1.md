@@ -70,7 +70,7 @@ Jetzt kommen Tatortfotos der Kriminaltechnik. Jeweils ein realistisches Foto, wi
 **F1 · Übersicht**
 ```
 Foto F1, Beschriftung „LICHTBILD F1 · ÜBERSICHT INNENRAUM“.
-Innenraum einer engen Holzhütte auf einem Weihnachtsmarkt, Lichterkette an der Decke. Links eine Werkbank mit Schnitzmessern und halbfertigen Holzfiguren, der Boden ist voller hellem Sägemehl. Vor der Werkbank ein weißer Kreideumriss einer liegenden Person (keine Leiche). Hinten eine Verkaufstheke, dahinter ein Regal mit geschnitzten Holzfiguren (Engel, Krippenfiguren). In der Mitte des Regals eine auffällige Lücke mit einem leeren roten Samtkissen. Unter der Theke eine alte, unauffällige Holzkiste mit eingebranntem Schriftzug „LEHRLING“ und kleinem Vorhängeschloss. An der Wand ein leerer Nagel. Verteilt gelbe Spurentafeln mit den Nummern 1 bis 9.
+Innenraum einer engen Holzhütte auf einem Weihnachtsmarkt, Lichterkette an der Decke. Links eine Werkbank mit Schnitzmessern und halbfertigen Holzfiguren, der Boden ist voller hellem Sägemehl. Vor der Werkbank ein weißer Kreideumriss einer liegenden Person (keine Leiche). Hinten eine Verkaufstheke, dahinter ein Regal mit geschnitzten Holzfiguren (Engel, Krippenfiguren). In der Mitte des Regals eine auffällige Lücke mit einem leeren roten Samtkissen. Unter der Theke eine alte, unauffällige Holzkiste mit eingebranntem Schriftzug „LEHRLING“ und kleinem Zahlenschloss. Der Deckel liegt im Schatten der Theke, man sieht ihn nicht. An der Wand ein leerer Nagel. Verteilt gelbe Spurentafeln mit den Nummern 1 bis 9.
 ```
 
 **F2 · Wanduhr**
@@ -120,7 +120,7 @@ M5 | Eingangstür, Zylinderschloss | Keine Kratz- oder Hebelspuren. Laut Zeuge P
 M6 | Verkaufsklappe | Von innen mit Schubriegel verschlossen, Riegel unbeschädigt.
 M7 | Schlüsselbund des Opfers | In der rechten Jackentasche des Opfers. Drei Schlüssel: Hütte 17, Wohnung, Transporter.
 M8 | Regal hinter der Theke | Leeres Samtkissen, Staubrand. Hier stand der Goldene Nikolaus.
-M9 | Holzkiste unter der Theke, Brandzeichen „LEHRLING“ | Mit Vorhängeschloss verschlossen. Nicht geöffnet.
+M9 | Holzkiste unter der Theke, Brandzeichen „LEHRLING“ | Mit Zahlenschloss verschlossen. Nicht geöffnet.
 
 Die Zeile M2 bitte vollständig übernehmen, auch die Faustregel. Keine Zeile hervorheben.
 ```
