@@ -22,35 +22,18 @@ td,th{border:1px solid var(--line);padding:5px 6px;text-align:left;vertical-alig
 .small{font:11px "Courier New",monospace;color:#7a7263}
 details{margin-top:10px}
 summary{cursor:pointer;font:700 14px system-ui,sans-serif;color:var(--red)}
-.mark{width:120px;height:60px;display:block}
+.mark{width:150px;height:auto;display:block}
 .bigmark{width:100%;max-width:360px;height:auto;display:block;margin:8px auto}
 </style>
 </head>
 <body>
-
-<!-- Signaturen: ein Satz Zeichen, H in der Mitte, Symbol daneben -->
-<svg width="0" height="0" style="position:absolute">
-  <defs>
-    <g id="H" stroke-width="6" stroke-linecap="round" fill="none">
-      <line x1="48" y1="12" x2="48" y2="48"/><line x1="72" y1="12" x2="72" y2="48"/><line x1="48" y1="30" x2="72" y2="30"/>
-    </g>
-    <!-- Stab rechts vom H, Krümme nach außen (rechts) = GOLDENER NIKOLAUS -->
-    <g id="stab"><use href="#H"/><g stroke-width="5" stroke-linecap="round" fill="none"><line x1="92" y1="48" x2="92" y2="20"/><path d="M92,20 C92,8 106,8 106,18 C106,24 100,25 99,21"/></g></g>
-    <!-- Note rechts vom H = ENGEL -->
-    <g id="note"><use href="#H"/><ellipse cx="89" cy="44" rx="6" ry="4.5" transform="rotate(-20 89 44)"/><g stroke-width="4" stroke-linecap="round" fill="none"><line x1="94" y1="43" x2="94" y2="13"/><path d="M94,13 C100,16 106,20 103,30"/></g></g>
-    <!-- Mondsichel links vom H = MARIA -->
-    <g id="mond"><use href="#H"/><path d="M32,12 A18,18 0 0,0 32,48 A24,24 0 0,1 32,12 Z" stroke="none"/></g>
-    <!-- Fahne links vom H, Wimpel nach rechts = JOSEF -->
-    <g id="fahne"><use href="#H"/><g stroke-width="4" stroke-linecap="round" fill="none"><line x1="22" y1="48" x2="22" y2="12"/></g><path d="M22,12 L36,17 L22,22 Z" stroke="none"/></g>
-  </defs>
-</svg>
 
 <div class="page noprint">
   <div class="note">
     <b>ENTWURF Etappe 4 – nur für Jonas.</b> Prüfkarte, Lösung und Tipps stehen ganz unten (zugeklappt).<br><br>
     <b>Wo:</b> an der Lachenden Kreuzung. Du trägst Umschlag 4 bei dir und gibst ihn ihr dort mit den Worten: „Zugriff erfolgt. Beide festgenommen. Jetzt brauchen wir die Tatwaffe.“<br><br>
     <b>Die Idee:</b> Lukas gesteht den Diebstahl, behauptet aber, sein Vater sei bei einem Gerangel gegen die Werkbank gestürzt. Die Rechtsmedizin hat in der Kopfhaut den Abdruck einer eingebrannten Signatur gefunden. Heinrich hat jede Figur unter dem Sockel signiert.<br>
-    <b>Der Kniff:</b> Der Abdruck passt auf den ersten Blick genau zur Signatur des <b>Hirten</b>. Der steht aber unbeschädigt im Regal. Ein Abdruck ist immer <b>spiegelverkehrt</b>, wie ein Stempel. Gespiegelt passt er nur auf den <b>Goldenen Nikolaus</b>, und der fehlt.<br><br>
+    <b>Der Kniff:</b> Der Abdruck sieht fast aus wie das Zeichen des <b>Hirten</b>, nur das B ist verdreht. Der Hirte steht aber unbeschädigt im Regal. Ein Abdruck ist immer <b>spiegelverkehrt</b>, wie ein Stempel. Gespiegelt passt er nur auf den <b>Goldenen Nikolaus</b>, und der fehlt.<br><br>
     <b>Material:</b> nur die Ausdrucke. Ihr Handy hilft ihr, wenn sie will: Die Selfie-Kamera zeigt Bilder gespiegelt.<br>
     <b>Dauer:</b> geschätzt 10 Minuten. Die Etappe ist bewusst kürzer, weil ihr draußen steht.
   </div>
@@ -100,10 +83,7 @@ summary{cursor:pointer;font:700 14px system-ui,sans-serif;color:var(--red)}
   </div>
   <h2>SKIZZE DES ABDRUCKS IN DER KOPFHAUT</h2>
   <div class="card">
-    <svg class="bigmark" viewBox="0 0 120 60" role="img" aria-label="Abdruck in der Kopfhaut">
-      <rect width="120" height="60" fill="#f1ddd2"/>
-      <g fill="#8e3b2e" stroke="#8e3b2e" transform="translate(120,0) scale(-1,1)"><use href="#stab"/></g>
-    </svg>
+    <svg class="bigmark" role="img" aria-label="Abdruck in der Kopfhaut" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><rect width="160" height="90" fill="#f1ddd2"/><g fill="#8e3b2e" stroke="#8e3b2e" transform="translate(80,45) rotate(-10) scale(0.84) translate(-80,-45) translate(160,0) scale(-1,1)"><g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="72" y1="22" x2="72" y2="68"/><line x1="90" y1="22" x2="90" y2="68"/><line x1="72" y1="45" x2="90" y2="45"/><path d="M90,22 C108,22 108,45 90,45 M90,45 C111,45 111,68 90,68"/></g><g stroke-width="5" stroke-linecap="round" fill="none"><line x1="130" y1="70" x2="130" y2="30"/><path d="M130,30 C130,15 145,15 145,25 C145,32 138,33 137,28"/></g><circle cx="50" cy="7" r="2.8" stroke="none"/><circle cx="62" cy="7" r="2.8" stroke="none"/><circle cx="56" cy="14" r="2.8" stroke="none"/><polygon points="56.0,73.5 57.6,77.8 62.2,78.0 58.6,80.8 59.8,85.3 56.0,82.7 52.2,85.3 53.4,80.8 49.8,78.0 54.4,77.8" stroke="none"/></g></svg>
     <p class="small" style="text-align:center">Maßstab ca. 3:1 · Zeichnung nach Fotodokumentation</p>
   </div>
 </div>
@@ -113,15 +93,15 @@ summary{cursor:pointer;font:700 14px system-ui,sans-serif;color:var(--red)}
   <div class="hdr"><span>POLIZEI MAYEN · SOKO DOM · AZ 17-1205</span><span>KRIMINALTECHNIK · NACHERMITTLUNG</span></div>
   <h1>INVENTAR HÜTTE 17</h1>
   <div class="card">
-    Aufgenommen mit Hilfe von Hermann Pütz. Heinrich Brauer hat alle seine Figuren aus Eiche geschnitzt. Der Sockel bleibt bei allen roh, also unbemalt und unvergoldet. Unter jeden Sockel hat er sein Zeichen eingebrannt: ein H und daneben ein Symbol für die Figur.
+    Aufgenommen mit Hilfe von Hermann Pütz. Heinrich Brauer hat alle seine Figuren aus Eiche geschnitzt. Der Sockel bleibt bei allen roh, also unbemalt und unvergoldet. Unter jeden Sockel hat er sein Zeichen eingebrannt: sein Monogramm HB, dazu einen Stab, drei Punkte und einen Stern. Bei jeder Figur sind sie anders angeordnet.
   </div>
   <table>
     <tr><th>Nr.</th><th>Figur</th><th>Zeichen unter dem Sockel</th><th>Verbleib</th></tr>
-    <tr><td>1</td><td>Engel mit Laute</td><td><svg class="mark" viewBox="0 0 120 60"><g fill="#4a3320" stroke="#4a3320"><use href="#note"/></g></svg></td><td>im Regal, unbeschädigt, keine Spuren</td></tr>
-    <tr><td>2</td><td>Hirte mit Stab</td><td><svg class="mark" viewBox="0 0 120 60"><g fill="#4a3320" stroke="#4a3320" transform="translate(120,0) scale(-1,1)"><use href="#stab"/></g></svg></td><td>im Regal, unbeschädigt, keine Spuren</td></tr>
-    <tr><td>3</td><td>Maria</td><td><svg class="mark" viewBox="0 0 120 60"><g fill="#4a3320" stroke="#4a3320"><use href="#mond"/></g></svg></td><td>im Regal, unbeschädigt, keine Spuren</td></tr>
-    <tr><td>4</td><td>Josef</td><td><svg class="mark" viewBox="0 0 120 60"><g fill="#4a3320" stroke="#4a3320"><use href="#fahne"/></g></svg></td><td>im Regal, unbeschädigt, keine Spuren</td></tr>
-    <tr><td>5</td><td>Goldener Nikolaus</td><td><svg class="mark" viewBox="0 0 120 60"><g fill="#4a3320" stroke="#4a3320"><use href="#stab"/></g></svg></td><td><b>fehlt</b></td></tr>
+    <tr><td>1</td><td>Engel mit Laute</td><td><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><g fill="#4a3320" stroke="#4a3320"><g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="72" y1="22" x2="72" y2="68"/><line x1="90" y1="22" x2="90" y2="68"/><line x1="72" y1="45" x2="90" y2="45"/><path d="M90,22 C108,22 108,45 90,45 M90,45 C111,45 111,68 90,68"/></g><g stroke-width="5" stroke-linecap="round" fill="none"><line x1="130" y1="70" x2="130" y2="30"/><path d="M130,30 C130,15 115,15 115,25 C115,32 122,33 123,28"/></g><circle cx="50" cy="7" r="2.8" stroke="none"/><circle cx="62" cy="7" r="2.8" stroke="none"/><circle cx="56" cy="14" r="2.8" stroke="none"/><polygon points="56.0,73.5 57.6,77.8 62.2,78.0 58.6,80.8 59.8,85.3 56.0,82.7 52.2,85.3 53.4,80.8 49.8,78.0 54.4,77.8" stroke="none"/></g></svg></td><td>im Regal, unbeschädigt, keine Spuren</td></tr>
+    <tr><td>2</td><td>Hirte mit Stab</td><td><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><g fill="#4a3320" stroke="#4a3320"><g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="72" y1="22" x2="72" y2="68"/><line x1="90" y1="22" x2="90" y2="68"/><line x1="72" y1="45" x2="90" y2="45"/><path d="M90,22 C108,22 108,45 90,45 M90,45 C111,45 111,68 90,68"/></g><g transform="translate(160,0) scale(-1,1)"><g stroke-width="5" stroke-linecap="round" fill="none"><line x1="130" y1="70" x2="130" y2="30"/><path d="M130,30 C130,15 145,15 145,25 C145,32 138,33 137,28"/></g></g><circle cx="98" cy="7" r="2.8" stroke="none"/><circle cx="110" cy="7" r="2.8" stroke="none"/><circle cx="104" cy="14" r="2.8" stroke="none"/><polygon points="104.0,73.5 105.6,77.8 110.2,78.0 106.6,80.8 107.8,85.3 104.0,82.7 100.2,85.3 101.4,80.8 97.8,78.0 102.4,77.8" stroke="none"/></g></svg></td><td>im Regal, unbeschädigt, keine Spuren</td></tr>
+    <tr><td>3</td><td>Maria</td><td><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><g fill="#4a3320" stroke="#4a3320"><g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="72" y1="22" x2="72" y2="68"/><line x1="90" y1="22" x2="90" y2="68"/><line x1="72" y1="45" x2="90" y2="45"/><path d="M90,22 C108,22 108,45 90,45 M90,45 C111,45 111,68 90,68"/></g><g stroke-width="5" stroke-linecap="round" fill="none"><line x1="130" y1="70" x2="130" y2="30"/><path d="M130,30 C130,15 145,15 145,25 C145,32 138,33 137,28"/></g><circle cx="50" cy="77" r="2.8" stroke="none"/><circle cx="62" cy="77" r="2.8" stroke="none"/><circle cx="56" cy="84" r="2.8" stroke="none"/><polygon points="56.0,3.5 57.6,7.8 62.2,8.0 58.6,10.8 59.8,15.3 56.0,12.7 52.2,15.3 53.4,10.8 49.8,8.0 54.4,7.8" stroke="none"/></g></svg></td><td>am Samstag um 16 Uhr verkauft, Käufer unbekannt</td></tr>
+    <tr><td>4</td><td>Josef</td><td><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><g fill="#4a3320" stroke="#4a3320"><g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="72" y1="22" x2="72" y2="68"/><line x1="90" y1="22" x2="90" y2="68"/><line x1="72" y1="45" x2="90" y2="45"/><path d="M90,22 C108,22 108,45 90,45 M90,45 C111,45 111,68 90,68"/></g><g transform="translate(160,0) scale(-1,1)"><g stroke-width="5" stroke-linecap="round" fill="none"><line x1="130" y1="70" x2="130" y2="30"/><path d="M130,30 C130,15 115,15 115,25 C115,32 122,33 123,28"/></g></g><circle cx="50" cy="7" r="2.8" stroke="none"/><circle cx="62" cy="7" r="2.8" stroke="none"/><circle cx="56" cy="14" r="2.8" stroke="none"/><polygon points="104.0,73.5 105.6,77.8 110.2,78.0 106.6,80.8 107.8,85.3 104.0,82.7 100.2,85.3 101.4,80.8 97.8,78.0 102.4,77.8" stroke="none"/></g></svg></td><td>fehlt, laut Pütz „wohl verkauft“, kein Kassenbeleg</td></tr>
+    <tr><td>5</td><td>Goldener Nikolaus</td><td><svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><g fill="#4a3320" stroke="#4a3320"><g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="72" y1="22" x2="72" y2="68"/><line x1="90" y1="22" x2="90" y2="68"/><line x1="72" y1="45" x2="90" y2="45"/><path d="M90,22 C108,22 108,45 90,45 M90,45 C111,45 111,68 90,68"/></g><g stroke-width="5" stroke-linecap="round" fill="none"><line x1="130" y1="70" x2="130" y2="30"/><path d="M130,30 C130,15 145,15 145,25 C145,32 138,33 137,28"/></g><circle cx="50" cy="7" r="2.8" stroke="none"/><circle cx="62" cy="7" r="2.8" stroke="none"/><circle cx="56" cy="14" r="2.8" stroke="none"/><polygon points="56.0,73.5 57.6,77.8 62.2,78.0 58.6,80.8 59.8,85.3 56.0,82.7 52.2,85.3 53.4,80.8 49.8,78.0 54.4,77.8" stroke="none"/></g></svg></td><td><b>fehlt</b></td></tr>
   </table>
 </div>
 
@@ -133,7 +113,7 @@ summary{cursor:pointer;font:700 14px system-ui,sans-serif;color:var(--red)}
       ☐ <b>Knopf:</b> Ja. Am Dufflecoat fehlt der Knebelknopf mit abgerissener Schlaufe, und M3 vom Tatort ist genau so ein Knopf.<br>
       ☐ <b>Unfall?</b> Nein. Laut Rechtsmedizin war es ein Schlag von hinten oben, ein Sturz ist ausgeschlossen, und die Werkbank passt nicht. <b>Lukas lügt.</b><br>
       ☐ <b>Tatwaffe: der Goldene Nikolaus.</b> Der Abdruck ist spiegelverkehrt, wie bei einem Stempel. Gespiegelt passt er nur auf das Zeichen des Nikolaus. Der Nikolaus fehlt, rohes Eichenholz am Sockel passt.<br><br>
-      Sagt sie <b>„der Hirte“</b>: „Negativ. Schauen Sie mal, wo der Hirte steht.“<br>
+      Sagt sie <b>„der Hirte“</b> oder <b>„der Engel“</b>: „Negativ. Schauen Sie mal, wo der steht.“<br>
       Alles richtig: „Positiv. Dann bleibt nur noch eine Frage: Wo hat Lukas den Nikolaus versteckt? Ab nach Hause.“ Danach kommt Etappe 5.
     </div>
   </details>
@@ -143,9 +123,12 @@ summary{cursor:pointer;font:700 14px system-ui,sans-serif;color:var(--red)}
     <div class="card">
       <b>1. Knopf:</b> Festnahmebericht: Am Dufflecoat fehlt der oberste Knebelknopf, die Schlaufe ist abgerissen. Am Tatort lag M3, ein Knebelknopf mit abgerissener Lederschlaufe. Passt.<br><br>
       <b>2. Unfall:</b> Lukas sagt, Heinrich sei gegen die Werkbank gestürzt. Die Rechtsmedizin schließt einen Sturz aus und sagt: Schlag von hinten oben, mit einem Gegenstand, der ein eingebranntes Zeichen trägt. Eine Werkbank hat kein Zeichen. Gelogen.<br><br>
-      <b>3. Tatwaffe (der Kniff):</b> Sie vergleicht die Skizze mit dem Inventar. Auf den ersten Blick ist es eindeutig: Stab links vom H, Krümme nach links, also <b>der Hirte (Nr. 2)</b>. Aber der Hirte steht unbeschädigt und ohne Spuren im Regal. Widerspruch.<br>
-      Aha: Ein Abdruck ist immer spiegelverkehrt, wie ein Stempel oder ein Fußabdruck. Spiegelt sie die Skizze, steht der Stab rechts vom H mit der Krümme nach rechts. Das ist das Zeichen von <b>Nr. 5, dem Goldenen Nikolaus</b>. Und genau der fehlt. Der rohe Sockel aus Eiche erklärt die Splitter, und weil der Sockel unvergoldet ist, fand man kein Gold in der Wunde.<br><br>
-      Zum Prüfen: Spiegelt man die anderen Zeichen (Engel, Maria, Josef), passt keins zum Abdruck. Die Lösung ist eindeutig.<br><br>
+      <b>3. Tatwaffe (der Kniff):</b> Drei Figuren sind nicht im Regal: Maria (verkauft), Josef (fehlt) und der Goldene Nikolaus (fehlt). Raten reicht also nicht, das Zeichen entscheidet.<br>
+      Erster Eindruck: Der Abdruck sieht aus wie das Zeichen des <b>Hirten (Nr. 2)</b>: Stab links mit Krümme nach außen, Punkte oben rechts, Stern unten rechts. Nur das B ist verdreht. „Ist halt ein Abdruck“, denkt man, und landet beim Hirten. Der steht aber unbeschädigt und ohne Spuren im Regal. Widerspruch.<br>
+      Aha: Das verdrehte B ist der Beweis, dass <b>alles</b> gespiegelt ist, nicht nur der Buchstabe. Ein Abdruck ist spiegelverkehrt wie ein Stempel. Spiegelt sie die ganze Skizze, steht der Stab rechts (Krümme nach außen), die Punkte oben links und der Stern unten links. Das ist exakt <b>Nr. 5, der Goldene Nikolaus</b>.<br>
+      Falle beim genauen Hinschauen: Der Engel (Nr. 1) sieht dem Nikolaus sehr ähnlich, aber seine Krümme zeigt nach innen. Die leichte Schräglage der Skizze kommt vom schrägen Schlag.<br>
+      Der rohe Sockel aus Eiche erklärt die Splitter, und weil der Sockel unvergoldet ist, fand man kein Gold in der Wunde.<br><br>
+      Eindeutig: Nur das Spiegelbild des Nikolaus-Zeichens ergibt den Abdruck. Das habe ich für alle fünf Zeichen geprüft.<br><br>
       <b>Saat für Etappe 5:</b> Der Nikolaus ist die Tatwaffe und nicht gefunden. Grete schrieb: „Die Figur bleibt, wo sie ist.“ Hermann sagte: „Die Lehrlingskiste … da schaut er seit Jahren nicht mehr rein.“
     </div>
   </details>
@@ -154,7 +137,7 @@ summary{cursor:pointer;font:700 14px system-ui,sans-serif;color:var(--red)}
     <summary>▶ TIPPS (mündlich, in dieser Reihenfolge)</summary>
     <div class="card">
       <b>Tipp 1:</b> „Kann der Hirte es gewesen sein? Wo steht er?“<br>
-      <b>Tipp 2:</b> „Was passiert mit einem Stempel, wenn man ihn aufdrückt?“<br>
+      <b>Tipp 2:</b> „Warum ist das B verdreht? Was passiert mit einem Stempel, wenn man ihn aufdrückt?“<br>
       <b>Tipp 3:</b> „Halten Sie die Skizze mal vor Ihre Selfie-Kamera.“
     </div>
   </details>
