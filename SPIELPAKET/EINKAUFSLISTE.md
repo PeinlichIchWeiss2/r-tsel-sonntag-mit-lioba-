@@ -26,7 +26,7 @@
 
 ## Vor dem Spiel erledigen
 
-- [ ] Alles ausdrucken. Danach eine Bankkarte auf Blatt F3 legen: Sohle geteilt durch Karte ergibt etwa 3,4.
+- [ ] Alles ausdrucken. Danach eine Bankkarte auf Blatt F3 legen: Sohle geteilt durch lange Kartenseite ergibt etwa 3,3–3,4.
 - [ ] Notizbuch-Seite `Etappe1_Notizbuch_M10.pdf` mit in Umschlag 1
 - [ ] In Brief A die vertippte Zeile mit blauem Kuli durchstreichen
 - [ ] Etikett auf den kleinen Umschlag kleben, Brief B rein

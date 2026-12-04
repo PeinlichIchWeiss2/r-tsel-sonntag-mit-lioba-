@@ -18,7 +18,7 @@ Lukas Brauer wollte die wertvolle Figur seines Vaters heimlich an Grete von Asch
 ## Codes und Zahlen
 - Zahlenschloss: **1971**
 - Tatzeit: 21:47 (Uhr zeigt 22:00, 13 Tage × 1 Min. vor)
-- Schuhgröße: 44 (43 bis 45 gelten lassen)
+- Schuhgröße: 44 (42 bis 46 gelten lassen). Rechnung: Sohle ÷ lange Kartenseite × 8,56 cm, oder Sohle ÷ kurze Kartenseite × 5,4 cm → ca. 29 cm × 1,5
 
 ## Was du vorher von Hand machst
 1. **Notizbuch** (Etappe 1): `Etappe1_Notizbuch_M10.pdf` ausdrucken und in Umschlag 1 legen.
