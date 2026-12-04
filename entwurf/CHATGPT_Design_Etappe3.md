@@ -61,7 +61,7 @@ Große Überschrift: **WERKSTATT LUKAS BRAUER**
 | W4 | Umschlag, im Briefkasten | Ohne Briefmarke und ohne Absender, also persönlich eingeworfen. Darin Brief B, offenbar verschlüsselt. |
 
 **Abschnitt VERMERK KRIMINALTECHNIK**, Text exakt:
-> Brief A und Brief B wurden auf derselben mechanischen Schreibmaschine geschrieben (identisches Schriftbild, das kleine „e“ steht bei beiden leicht über der Zeile).
+> Brief A und Brief B wurden auf derselben mechanischen Schreibmaschine geschrieben (identisches Schriftbild, das große „S“ sitzt bei beiden leicht schief).
 
 **Abschnitt AUFTRAG**, Text exakt:
 > 1. Was steht in Brief B?
