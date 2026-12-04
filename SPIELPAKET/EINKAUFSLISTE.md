@@ -1,10 +1,10 @@
-# SOKO DOM · Einkaufsliste für Samstag, 5.12.
+# SOKO DOM · Einkaufsliste für heute, Freitag 4.12.
 
 ## Kaufen
 
 - [ ] **Zahlenschloss, 4-stellig** (kleines Vorhängeschloss oder Kabelschloss, ca. 5 €; Baumarkt, Action, Kaufland). Code 1971.
 - [ ] **Kiste mit Verschluss**, an den das Schloss passt (Holzkiste mit Schließe oder Öse, Kassette; Action, Depot, Baumarkt). Nur, wenn du keine hast.
-- [ ] **5 gleiche Schoko-Nikoläuse in Goldfolie** (gleiche Marke, gleiche Größe; einer ist das „Original E“, vier sind Attrappen). Am Samstag vor Nikolaus können sie ausverkauft sein, also früh gehen und am besten 6 kaufen.
+- [ ] **5 gleiche Schoko-Nikoläuse in Goldfolie** (gleiche Marke, gleiche Größe; einer ist das „Original E“, vier sind Attrappen). Kurz vor Nikolaus können sie knapp sein, am besten 6 kaufen.
 - [ ] **5 große Umschläge** (C4, A4 passt ungeknickt rein) für Umschlag 1 bis 5
 - [ ] **1 normaler Briefumschlag** (DIN lang) für Brief B (Spur W4, Etappe 3)
 - [ ] **1 Prospekthülle** für Umschlag 4, falls es an der Kreuzung regnet
@@ -24,7 +24,7 @@
 - [ ] Handy- oder Taschenlampe für Etappe 4 (im Dezember ist es draußen früh dunkel)
 - [ ] Bluetooth-Box für den Song am Schluss
 
-## Samstag erledigen
+## Vor dem Spiel erledigen
 
 - [ ] Noch offen bei ChatGPT und von mir zu prüfen: Notizbuch-Seite, Etappe 4 (2 Seiten), Karte „Inhalt der Lehrlingskiste“
 - [ ] Alles ausdrucken. Danach eine Bankkarte auf Blatt F3 legen: Sohle geteilt durch Karte ergibt etwa 3,4.

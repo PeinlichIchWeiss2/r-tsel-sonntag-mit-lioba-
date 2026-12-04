@@ -28,7 +28,7 @@ Die Handschrift ist die eines älteren Handwerkers: etwas krakelig, leicht schr�
 
 ```
 Krippenfiguren nachschnitzen: 2× Hirte, 1× Engel
-Kasse Fr. 4.12.: 386,50 €
+Kasse Mo. 30.11.: 386,50 €
 Messer schleifen lassen
 ```
 
@@ -37,16 +37,16 @@ Die Zeile „Messer schleifen lassen“ ist **durchgestrichen** (einfacher Stric
 ### Rechte Seite (aktuelle Einträge), Text exakt, Zeile für Zeile:
 
 ```
-Händlersitzung Do 19 Uhr – Gage Nikolaus (Ferdi wird toben)
+Händlersitzung Mi 19 Uhr – Gage Nikolaus (Ferdi wird toben)
 Grete v. A. wieder angerufen. 8.000 für den Goldenen. NEIN!
 Lukas – Werkstatt. Nicht schon wieder.
 Hermann 5.000 → nach Weihnachten, versprochen!
-Wanduhr geht jeden Tag 1 Min. vor. Zuletzt gestellt: So. 22.11. abends. Batterie bald wechseln.
+Wanduhr geht jeden Tag 1 Min. vor. Zuletzt gestellt: Fr. 20.11. abends. Batterie bald wechseln.
 Sägemehl kaufen · Blattgold bestellen
 ```
 
 - Das Wort „NEIN!“ zweimal unterstrichen.
-- **Die Zeile mit der Wanduhr** genauso unauffällig wie die anderen, aber **besonders gut lesbar**. Sie darf auf zwei Zeilen umbrechen. „1 Min.“ und „So. 22.11.“ müssen eindeutig zu erkennen sein.
+- **Die Zeile mit der Wanduhr** genauso unauffällig wie die anderen, aber **besonders gut lesbar**. Sie darf auf zwei Zeilen umbrechen. „1 Min.“ und „Fr. 20.11.“ müssen eindeutig zu erkennen sein.
 
 Unter dem Foto eine Bildunterschrift, Text exakt:
 > M10 · Notizbuch, aufgeschlagen auf der Werkbank. Letzte beschriebene Doppelseite.
@@ -56,8 +56,8 @@ Unter dem Foto eine Bildunterschrift, Text exakt:
 ## Kontrollliste (bitte am Ende jeden Punkt bestätigen)
 
 - [ ] Alle 9 Zeilen wortgenau (3 links, 6 rechts).
-- [ ] „Wanduhr geht jeden Tag 1 Min. vor. Zuletzt gestellt: So. 22.11. abends. Batterie bald wechseln.“ exakt und gut lesbar.
-- [ ] „8.000“, „5.000“, „Do 19 Uhr“, „Fr. 4.12.“ und „386,50 €“ exakt.
+- [ ] „Wanduhr geht jeden Tag 1 Min. vor. Zuletzt gestellt: Fr. 20.11. abends. Batterie bald wechseln.“ exakt und gut lesbar.
+- [ ] „8.000“, „5.000“, „Mi 19 Uhr“, „Mo. 30.11.“ und „386,50 €“ exakt.
 - [ ] Nur „Messer schleifen lassen“ ist durchgestrichen.
 - [ ] Keine Markierung, kein Pfeil, keine Hervorhebung der Uhr-Zeile.
 - [ ] Kein zusätzlicher Text im Notizbuch.

@@ -1,9 +1,9 @@
-# SOKO DOM · Ablauf Sonntag, 6. Dezember 2026 (nur für Jonas)
+# SOKO DOM · Ablauf Freitag, 4. Dezember 2026 (nur für Jonas)
 
 Die ausführlichen Prüfkarten und Tipps stehen in `2_Spielleitung_nur_Jonas/`. Hier steht alles auf einen Blick.
 
 ## Die Geschichte in drei Sätzen
-Lukas Brauer wollte die wertvolle Figur seines Vaters heimlich an Grete von Aschen verkaufen, um sich eine eigene Werkstatt zu finanzieren. Am Samstagabend wird er in Hütte 17 von seinem Vater überrascht und erschlägt ihn um 21:47 mit dem Goldenen Nikolaus. Die Tatwaffe versteckt er in der Lehrlingskiste, zu den vier Attrappen, die er geschnitzt hat, um den Nikolaus mehrfach zu verkaufen.
+Lukas Brauer wollte die wertvolle Figur seines Vaters heimlich an Grete von Aschen verkaufen, um sich eine eigene Werkstatt zu finanzieren. Am Donnerstagabend (3.12.) wird er in Hütte 17 von seinem Vater überrascht und erschlägt ihn um 21:47 mit dem Goldenen Nikolaus. Die Tatwaffe versteckt er in der Lehrlingskiste, zu den vier Attrappen, die er geschnitzt hat, um den Nikolaus mehrfach zu verkaufen.
 
 ## Was wann übergeben wird
 
@@ -22,11 +22,11 @@ Lukas Brauer wollte die wertvolle Figur seines Vaters heimlich an Grete von Asch
 
 ## Was du vorher von Hand machst
 1. **Notizbuch** (Etappe 1): macht ChatGPT als Foto-Seite (`AUFTRAG_AN_CHATGPT_Notizbuch.md`). Alternativ schreibst du diese Zeilen von Hand:
-   - Händlersitzung Do 19 Uhr – Gage Nikolaus (Ferdi wird toben)
+   - Händlersitzung Mi 19 Uhr – Gage Nikolaus (Ferdi wird toben)
    - Grete v. A. wieder angerufen. 8.000 für den Goldenen. NEIN!
    - Lukas – Werkstatt. Nicht schon wieder.
    - Hermann 5.000 → nach Weihnachten, versprochen!
-   - Wanduhr geht jeden Tag 1 Min. vor. Zuletzt gestellt: So. 22.11. abends. Batterie bald wechseln.
+   - Wanduhr geht jeden Tag 1 Min. vor. Zuletzt gestellt: Fr. 20.11. abends. Batterie bald wechseln.
    - Sägemehl kaufen · Blattgold bestellen
 2. **Brief A** (Etappe 3): die Zeile „Ojt Bszrt odz örofrt imromdovjzoh.“ mit blauem Kuli durchstreichen, aber lesbar lassen.
 3. **Brief B** in den kleinen Umschlag, das Etikett „Herrn Lukas Brauer – persönlich –“ draufkleben.
