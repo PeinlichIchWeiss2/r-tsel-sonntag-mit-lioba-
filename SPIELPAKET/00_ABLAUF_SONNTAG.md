@@ -21,7 +21,7 @@ Lukas Brauer wollte die wertvolle Figur seines Vaters heimlich an Grete von Asch
 - Schuhgröße: 44 (43 bis 45 gelten lassen)
 
 ## Was du vorher von Hand machst
-1. **Notizbuch** (Etappe 1), diese Zeilen von Hand und etwas krakelig:
+1. **Notizbuch** (Etappe 1): macht ChatGPT als Foto-Seite (`AUFTRAG_AN_CHATGPT_Notizbuch.md`). Alternativ schreibst du diese Zeilen von Hand:
    - Händlersitzung Do 19 Uhr – Gage Nikolaus (Ferdi wird toben)
    - Grete v. A. wieder angerufen. 8.000 für den Goldenen. NEIN!
    - Lukas – Werkstatt. Nicht schon wieder.
