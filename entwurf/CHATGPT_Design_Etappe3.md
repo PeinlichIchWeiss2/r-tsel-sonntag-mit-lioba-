@@ -58,7 +58,7 @@ Große Überschrift: **WERKSTATT LUKAS BRAUER**
 | W1 | Fahrrad im Hof | Hinterreifen platt, Spinnweben zwischen den Speichen. Seit Wochen nicht bewegt. |
 | W2 | Werkbank | Skizzen für eine eigene Werkstatt, Mietangebot für ein Ladenlokal. Handschriftlich: „Kaution bis 15.12.!!“ |
 | W3 | Brief A, im Ordner „Finanzen“ | Getippter Brief von Margarete von Aschen, datiert 20.11.2026. |
-| W4 | Umschlag, im Briefkasten | Ohne Briefmarke und ohne Absender, also persönlich eingeworfen. Darin Brief B, offenbar verschlüsselt. |
+| W4 | Umschlag, geöffnet, auf dem Küchentisch | Ohne Briefmarke und ohne Absender, also persönlich eingeworfen. Lukas war also nachts kurz zu Hause. Darin Brief B, offenbar verschlüsselt. |
 
 **Abschnitt VERMERK KRIMINALTECHNIK**, Text exakt:
 > Brief A und Brief B wurden auf derselben mechanischen Schreibmaschine geschrieben (identisches Schriftbild, das große „S“ sitzt bei beiden leicht schief).

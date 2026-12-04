@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etappe 2 Entwurf</title>
+<style>
+:root{--paper:#f3ead8;--ink:#1d1f24;--red:#a3231f;--blue:#1c2b45;--muted:#6b6457;--line:#c9bca3}
+body{margin:0;background:#2a2d33;font-family:Georgia,serif;color:var(--ink)}
+.page{max-width:820px;margin:24px auto;background:var(--paper);padding:28px 32px;box-shadow:0 6px 24px #0008}
+@media(max-width:600px){.page{margin:0;padding:18px 16px}}
+.hdr{display:flex;justify-content:space-between;font:12px/1.4 "Courier New",monospace;color:var(--muted);border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
+h1{font:700 26px/1.1 "Courier New",monospace;letter-spacing:1px;margin:6px 0}
+h2{font:700 16px "Courier New",monospace;background:var(--blue);color:#fff;display:inline-block;padding:3px 8px;margin:22px 0 8px}
+.stamp{display:inline-block;border:3px solid var(--red);color:var(--red);font:700 14px "Courier New",monospace;padding:2px 8px;transform:rotate(-4deg)}
+.card{border:1px solid var(--line);background:#fffaf0;padding:10px 12px;margin:8px 0}
+.card b{font-family:"Courier New",monospace}
+.mono{font-family:"Courier New",monospace;font-size:14px}
+.small{font:10px "Courier New",monospace;color:#8a8273}
+table{border-collapse:collapse;width:100%;font:13px "Courier New",monospace}
+td,th{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.note{font:13px/1.5 system-ui,sans-serif;background:#fff3c4;border-left:4px solid #e0b100;padding:8px 12px;margin:12px 0}
+details{margin-top:10px}
+summary{cursor:pointer;font:700 14px system-ui,sans-serif;color:var(--red)}
+svg{width:100%;height:auto;display:block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:600px){.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="note"><b>ENTWURF Etappe 2 – nur für Jonas.</b> Das ist der Inhalt, nicht das finale Design. Prüfkarte, Lösung und Tipps stehen ganz unten (zugeklappt).<br>
+  <b>Was sie aus Etappe 1 braucht</b> (steht nicht in dieser Akte): Tatzeit 21:47 · Schuhgröße 44 · Hütte mit Schlüssel geöffnet.</div>
+
+  <div class="hdr"><span>SOKO DOM · AZ 17-1205</span><span>UMSCHLAG 2 · ETAPPE 2</span></div>
+  <span class="stamp">VERTRAULICH</span>
+  <h1>WER WAR IN HÜTTE 17?</h1>
+
+  <h2>AUFTRAG</h2>
+  <div class="card">
+    Die Kamera über Hütte 17 hat nichts aufgezeichnet, weil der Kollege in der Leitstelle an Mordoku-Rätsel 38 saß und den Ausfall nicht bemerkt hat. Wir haben stattdessen Zeugen befragt. Die wenigsten hatten eine Uhr im Blick, aber die Domglocken schlagen jede Viertelstunde und gehen exakt.<br><br>
+    <b>1.</b> Nehmen Sie Ihr Tatortprotokoll zur Hand. Welche der sechs Personen passen überhaupt zu den Spuren vom Tatort?<br>
+    <b>2.</b> Wann genau war der Täter in der Hütte?<br>
+    <b>3.</b> Wer von den Verbliebenen war es? Prüfen Sie jeden: Konnte er zu dieser Zeit in der Hütte sein?<br>
+    <b>4.</b> Wer hat in seiner Aussage gelogen?<br><br>
+    Wenn Sie sich sicher sind: Melden Sie Täter und Begründung persönlich der Dienststellenleitung.
+  </div>
+
+  <h2>LAGEPLAN · SICHERHEITSDIENST</h2>
+  <svg viewBox="0 0 800 560" role="img" aria-label="Lageplan Weihnachtsmarkt">
+    <rect x="0" y="0" width="800" height="560" fill="#e9dfc8"/>
+    <path d="M250 120 l20 -60 l20 60 l40 0 l20 -60 l20 60 l0 60 l-120 0 z" fill="#b8ad97" stroke="#6b6457"/>
+    <text x="310" y="168" font-family="Courier New" font-size="13" text-anchor="middle" fill="#3b382f">KÖLNER DOM</text>
+    <path d="M760 0 C 720 200 790 380 740 560" stroke="#8fa7bd" stroke-width="30" fill="none" opacity=".6"/>
+    <text x="755" y="300" font-family="Courier New" font-size="12" fill="#3d5a75" transform="rotate(80 755 300)">RHEIN</text>
+    <g stroke="#3b382f" stroke-width="3" fill="none">
+      <line x1="110" y1="90" x2="170" y2="300"/>
+      <line x1="110" y1="90" x2="430" y2="60"/>
+      <line x1="430" y1="60" x2="500" y2="250"/>
+      <line x1="170" y1="300" x2="500" y2="250"/>
+      <line x1="170" y1="300" x2="330" y2="320"/>
+      <line x1="330" y1="320" x2="500" y2="250"/>
+      <line x1="330" y1="320" x2="360" y2="440"/>
+      <line x1="170" y1="300" x2="360" y2="440"/>
+      <line x1="500" y1="250" x2="640" y2="140"/>
+      <line x1="500" y1="250" x2="620" y2="400"/>
+      <line x1="620" y1="400" x2="680" y2="510"/>
+      <line x1="360" y1="440" x2="620" y2="400"/>
+      <line x1="500" y1="250" x2="700" y2="270"/>
+      <line x1="700" y1="270" x2="640" y2="140"/>
+    </g>
+    <g font-family="Courier New" font-size="15" font-weight="700" fill="#a3231f">
+      <text x="122" y="200">3</text>
+      <text x="270" y="68">2</text>
+      <text x="475" y="150">3</text>
+      <text x="335" y="270">2</text>
+      <text x="245" y="300">1</text>
+      <text x="420" y="278">1</text>
+      <text x="352" y="385">1</text>
+      <text x="245" y="390">4</text>
+      <text x="575" y="185">2</text>
+      <text x="570" y="320">5</text>
+      <text x="660" y="455">3</text>
+      <text x="490" y="440">5</text>
+      <text x="600" y="252">3</text>
+      <text x="680" y="205">2</text>
+    </g>
+    <text x="20" y="545" font-family="Courier New" font-size="12" fill="#3b382f">Rote Zahlen = Gehzeit in Minuten im Marktgedränge</text>
+    <g font-family="Courier New" font-size="12" fill="#1d1f24">
+      <g><circle cx="110" cy="90" r="20" fill="#1c2b45"/><text x="110" y="96" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">Z</text><text x="110" y="128" text-anchor="middle">Haltestelle Dom/Hbf</text></g>
+      <g><circle cx="430" cy="60" r="20" fill="#1c2b45"/><text x="430" y="66" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">T</text><text x="430" y="30" text-anchor="middle">Maronistand Nordseite</text></g>
+      <g><circle cx="170" cy="300" r="20" fill="#1c2b45"/><text x="170" y="306" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">I</text><text x="95" y="340">Domplatte (Straßenmusik)</text></g>
+      <g><circle cx="330" cy="320" r="20" fill="#1c2b45"/><text x="330" y="326" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">D</text><text x="330" y="355" text-anchor="middle">Domtreppe</text></g>
+      <g><rect x="472" y="222" width="56" height="56" fill="#a3231f"/><text x="500" y="257" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">M</text><text x="500" y="300" text-anchor="middle">Hüttenzeile</text><text x="500" y="314" text-anchor="middle">Hütte 17 · 18 · Krippe</text></g>
+      <g><circle cx="700" cy="270" r="20" fill="#1c2b45"/><text x="700" y="276" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">K</text><text x="700" y="304" text-anchor="middle">Kinderkarussell</text><text x="700" y="318" text-anchor="middle">+ Fotobox</text></g>
+      <g><circle cx="640" cy="140" r="20" fill="#1c2b45"/><text x="640" y="146" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">R</text><text x="640" y="110" text-anchor="middle">Reibekuchen</text></g>
+      <g><circle cx="360" cy="440" r="20" fill="#1c2b45"/><text x="360" y="446" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">P</text><text x="360" y="478" text-anchor="middle">Philharmonie / Böll-Platz</text></g>
+      <g><circle cx="620" cy="400" r="20" fill="#1c2b45"/><text x="620" y="406" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">L</text><text x="560" y="380">Alter Markt</text></g>
+      <g><circle cx="680" cy="510" r="20" fill="#1c2b45"/><text x="680" y="516" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">U</text><text x="600" y="545">Heumarkt</text></g>
+    </g>
+  </svg>
+
+  <h2>ZEUGENAUSSAGEN</h2>
+  <div class="grid2">
+    <div class="card"><b>Zeugin 1 · Betreiberin Krippenstand, direkt gegenüber von Hütte 17</b><br>„Kurz bevor die Glocken Dreiviertel schlugen, ging einer mit dunkler Mütze in Brauers Hütte. Hat selbst aufgeschlossen, Hände leer. Kurz danach kam der alte Brauer selbst und ging rein. Rausgekommen ist der mit der Mütze, als drüben bei Gabi die große Runde für die Kegeltruppe rausging. Die haben so gegrölt, dass ich hingeguckt hab. Sonst ist da niemand rein oder raus, die Tür hatte ich die ganze Zeit vor der Nase.“</div>
+    <div class="card"><b>Zeugin 2 · Verkäuferin, Reibekuchenstand</b><br>„Die zwei alten Herren an Tisch 3 kenn ich, die kommen jedes Jahr. Der eine ist bald nach der ersten Bestellung weg, irgendwas mit Kasse vergessen. Der mit dem Hut ist geblieben und hat noch zweimal nachbestellt, ich hab’s ihm jedes Mal an den Tisch gebracht.“<br><span class="small">Anlage: Bons Tisch 3 (Beleg C)</span></div>
+    <div class="card"><b>Zeugin 3 · Garderobiere, Philharmonie</b><br>„Der Security-Mann hat seinen Kontrollgang im Foyer gemacht und ist dann raus. Zurück kam er erst, als der Streit um den vertauschten Mantel losging. Ab halb zehn kamen übrigens alle außen rum über den Böll-Platz rein und haben über das Gitter am Treppenaufgang geschimpft. Die Dame im Kamelhaarmantel hat sich angestellt, als es Dreiviertel schlug, die kenne ich, die kommt immer.“</div>
+    <div class="card"><b>Zeugin 4 · Mutter, Familie Krämer</b><br>„Wir haben mit den Kindern ein Foto mit dem Nikolaus in der Fotobox gemacht. Wir haben extra gewartet: genau beim letzten Glockenschlag um zehn. Die Kinder wollten unbedingt mit Glocken.“<br><span class="small">Anlage: Fotobox-Ausdrucke (Beleg D)</span></div>
+    <div class="card"><b>Zeuge 5 · Straßenmusiker, Domplatte</b><br>„Ob mir was aufgefallen ist? Kurz nach halb zehn hat mir einer mit dunkler Mütze fünf Euro in den Koffer geworfen und sich ‚Der Mörder ist immer der Gärtner‘ von Reinhard Mey gewünscht. Am Nikolausabend! Gesicht hab ich nicht gesehen, der hatte den Schal bis zur Nase.“</div>
+  </div>
+
+  <h2>DIE VERDÄCHTIGEN</h2>
+  <div class="card"><b>Nr. 1 · Gabi Hennes</b> (Glühweinstand „Dreikönigswärmer“, Hütte 18, 52, Schuhgröße 38, kein Schlüssel)<br><i>Motiv: Seit Jahren Streit mit Heinrich. Hat ihm 8.000 € für seinen Standplatz geboten und wurde abgewiesen.</i><br>„Ich stand den ganzen Abend an meiner Theke. Samstag vor Nikolaus, da ist die Hölle los.“</div>
+  <div class="card"><b>Nr. 2 · Dieter Kowalski</b> (Security S3, 45, Schuhgröße 44, Generalschlüssel, im Winterdienst dunkle Strickmütze)<br><i>Motiv: Hat sich vor zwei Wochen auffällig nach dem Wert der Figur erkundigt.</i><br>„Ich war ab halb zehn an der Philharmonie, Foyer und Vorplatz. Bin da rein und raus. Zu Brauers Hütte bin ich nicht.“</div>
+  <div class="card"><b>Nr. 3 · Lukas Brauer</b> (Sohn, 34, Schuhgröße 44, eigener Schlüssel)<br><i>Motiv: Will eine eigene Werkstatt eröffnen. Der Vater weigert sich, die Figur zu verkaufen.</i><br>„Ich hab Papa bis neun beim Aufräumen geholfen. Dann bin ich mit dem Fahrrad heim nach Ehrenfeld, so gegen halb zehn war ich da. Den Rest des Abends lag ich auf dem Sofa, Kopfhörer auf. Mehr war da nicht.“</div>
+  <div class="card"><b>Nr. 4 · Margarete von Aschen</b> (Kunstsammlerin, 63, Schuhgröße 39, kein Schlüssel)<br><i>Motiv: Sammelt Krippenkunst. Hat 8.000 € für den Goldenen Nikolaus geboten und wurde abgewiesen.</i><br>„Ich war im Konzert in der Philharmonie, danach an der Garderobe. Bitte, dann eben nicht.“</div>
+  <div class="card"><b>Nr. 5 · Hermann Pütz</b> (Heinrichs bester Freund, 73, Schuhgröße 44, trägt Hut, Ersatzschlüssel „für Notfälle“)<br><i>Auffällig: Hat die Leiche gefunden. Heinrich schuldet ihm seit Jahren 5.000 €.</i><br>„Wir waren beim Reibekuchen. Heinrich ist zurück, weil er die Kasse vergessen hatte. Ich hab gewartet und gewartet. Kurz nach zehn bin ich rüber, und da lag er.“</div>
+  <div class="card"><b>Nr. 6 · Ferdi Schmitz</b> („der Markt-Nikolaus“, 58, Schuhgröße 44 – die Nikolausstiefel, eigener Schlüssel, weil er sich in Hütte 17 umzieht)<br><i>Motiv: Heinrich ist Sprecher der Markthändler. Die haben Ferdis Gage dieses Jahr schon wieder gekürzt. „Zwanzig Jahre mach ich das, und jetzt soll ich für ’nen Appel und ’n Ei den Bart tragen.“</i><br>„Ich hab den ganzen Abend am Kinderkarussell Fotos mit den Kleinen gemacht. Fragen Sie die Fotobox.“</div>
+
+  <h2>BELEGE</h2>
+  <div class="card"><b>Beleg A · Kassenjournal „Dreikönigswärmer“, Hütte 18 (Auszug)</b>
+    <table>
+      <tr><th>Zeit</th><th>Posten</th><th>Bemerkung</th></tr>
+      <tr><td>21:41</td><td>2x Kinderpunsch</td><td></td></tr>
+      <tr><td>21:46</td><td>4x Glühwein</td><td></td></tr>
+      <tr><td>21:52</td><td>12x Glühwein, 1x Runde Schnaps</td><td>Kegelclub „Alle Neune“</td></tr>
+      <tr><td>21:58</td><td>1x Eierpunsch</td><td></td></tr>
+    </table>
+  </div>
+  <div class="card"><b>Beleg B · Funkprotokoll Sicherheitsdienst</b> (Leitstellenzeit)
+    <table>
+      <tr><th>Zeit</th><th>Kennung</th><th>Meldung</th></tr>
+      <tr><td>21:28</td><td>S1</td><td>Sektor T ruhig</td></tr>
+      <tr><td>21:30</td><td>S2</td><td>Sektor D: Streuwagen kommt nicht durch, Gitter bleibt bis Marktende stehen</td></tr>
+      <tr><td>21:31</td><td>S3</td><td>Rundgang Sektor M beendet, übernehme Sektor P</td></tr>
+      <tr><td>21:36</td><td>S3</td><td>Sektor P, Foyer: alles ruhig, gehe raus auf den Vorplatz</td></tr>
+      <tr><td>21:54</td><td>S3</td><td>Sektor P, Garderobe: Streit um vertauschten Mantel, kläre das</td></tr>
+      <tr><td>22:06</td><td>Leitstelle</td><td>Notruf Sektor M, Hütte 17. Alle Kräfte dorthin</td></tr>
+    </table>
+  </div>
+  <div class="card mono"><b>Beleg C · Bons Reibekuchenstand, Tisch 3</b><br>
+    21:43 · 2x Reibekuchen mit Apfelmus<br>
+    21:47 · 1x Kakao<br>
+    21:51 · 1x Reibekuchen extra</div>
+  <div class="card mono"><b>Beleg D · Zwei Ausdrucke der Fotobox am Kinderkarussell</b><br>
+    Foto 1: „Frohe Weihnachten vom Dom!“ · 05.12.2026 · 21:39 · Nikolaus mit zwei Kindern auf dem Schoß<br>
+    Foto 2: „Frohe Weihnachten vom Dom!“ · 05.12.2026 · 21:55 · Nikolaus mit Familie Krämer<br>
+    <span class="small">FotoFix 3000 · Gerät 17-B · Systemzeit nicht synchronisiert · Wartung fällig</span></div>
+
+  <details>
+    <summary>▶ PRÜFKARTE FÜR JONAS (wenn sie dir ihr Ergebnis meldet)</summary>
+    <div class="card">
+      <b>Richtig ist:</b> Täter = <b>Lukas (Nr. 3)</b>. Gelogen hat <b>Lukas</b>.<br><br>
+      <b>Lass sie begründen.</b> Eine gute Meldung enthält:<br>
+      ☐ Gabi und Margarete raus: Schuhgröße und kein Schlüssel<br>
+      ☐ Zeitfenster: rein vor 21:45, raus 21:52 (Kegelclub-Bon)<br>
+      ☐ Hermann raus: Bons Tisch 3, um 21:47 beim Reibekuchen<br>
+      ☐ Ferdi raus: Fotobox geht 5 Min. nach, Foto 1 war in Wahrheit 21:44<br>
+      ☐ Dieter raus: Treppe gesperrt (Gitter), Umweg 6 Min., also nicht um 21:54 zurück<br>
+      ☐ Lukas bleibt, also ist „ab halb zehn zu Hause“ gelogen<br><br>
+      <b>Wenn sie falsch liegt:</b> Sag nur „Negativ“ und nenne höchstens, bei welcher Person ihre Begründung nicht hält. Verrate nicht, warum.<br>
+      <b>Wenn sie richtig rät, aber nicht begründen kann:</b> Sag: „Der Verdacht ist richtig, aber vor Gericht reicht das nicht. Wie schließen Sie die anderen aus?“
+    </div>
+  </details>
+
+  <details>
+    <summary>▶ LÖSUNGSWEG</summary>
+    <div class="card">
+      <b>1. Filter:</b> Schuhgröße 44 und Schlüssel. Gabi (38) und Margarete (39) haben beide keinen Schlüssel. Es bleiben Dieter, Lukas, Hermann und Ferdi.<br><br>
+      <b>2. Zeitfenster (Krippen-Zeugin + Kassenjournal):</b> Rein „kurz bevor die Glocken Dreiviertel schlugen“, also vor 21:45. Raus, als die Runde für die Kegeltruppe rausging, laut Journal 21:52. Sonst geht niemand raus. <b>Der Täter war von spätestens 21:45 bis 21:52 in der Hütte.</b><br><br>
+      <b>3a. Hermann (Aufwärmen):</b> Die Verkäuferin sagt, der Mann mit Hut sei an Tisch 3 geblieben. Die Bons zeigen 21:43, 21:47 und 21:51. Um 21:47 saß er also beim Reibekuchen. <b>Raus.</b><br><br>
+      <b>3b. Ferdi (Aha 1, die falsche Uhr):</b> Laut Ausdruck 21:39 und 21:55. Naiv gerechnet: 21:39 + 3 Min. = 21:42 an der Hütte, raus 21:52 + 3 Min. = 21:55 zurück. <i>Es passt also scheinbar!</i><br>
+      Aber: „Systemzeit nicht synchronisiert“, und Familie Krämer sagt, Foto 2 war genau um 22:00. Die Box geht also 5 Minuten nach. Foto 1 war in Wahrheit <b>21:44</b>. Da stand Ferdi am Karussell und kann nicht vor 21:45 in der Hütte gewesen sein (3 Min. Weg). <b>Raus.</b><br><br>
+      <b>3c. Dieter (Aha 2, die gesperrte Treppe):</b> Laut Funk um 21:36 raus auf den Vorplatz der Philharmonie, um 21:54 wieder an der Garderobe (das bestätigt die Garderobiere). Über die Treppe P → D → M sind es 2 Minuten: Er hätte rein- und um 21:52 raus- und um 21:54 zurückgehen können. <i>Es passt perfekt!</i><br>
+      Aber das Wort „gesperrt“ fällt nie. Die Garderobiere erzählt, dass alle wegen des Gitters am Treppenaufgang außen rum kamen, und laut Funk bleibt das Gitter an Sektor D bis Marktende stehen. Der Umweg M → I → P dauert 2 + 4 = 6 Minuten. Raus um 21:52, zurück frühestens um 21:58. <b>Raus.</b><br><br>
+      <b>4. Lukas bleibt übrig.</b> Er behauptet, ab halb zehn zu Hause gewesen zu sein. <b>Gelogen.</b><br><br>
+      <b>Nachträglicher Gänsehaut-Moment:</b> Der Mann mit Mütze beim Straßenmusiker hat sich „Der Mörder ist immer der Gärtner“ gewünscht. Das war Lukas, kurz bevor er zur Hütte ging. In Etappe 2 ist diese Aussage nur Stimmung. In Etappe 5 wird sie zum Schlüssel (Code = Erscheinungsjahr des Songs, 1971).
+    </div>
+  </details>
+
+  <details>
+    <summary>▶ TIPPS (wenn sie hängt, in dieser Reihenfolge mündlich geben)</summary>
+    <div class="card">
+      <b>Tipp 1:</b> „Bauen Sie zuerst das Zeitfenster: Wann ging der Mann rein, wann kam er raus? Die Krippen-Zeugin nennt keine Uhrzeiten, aber andere Unterlagen verraten sie.“<br><br>
+      <b>Tipp 2:</b> „Nicht jede Uhr geht richtig.“ (für Ferdi) / „Nicht jeder Weg auf der Karte war an dem Abend frei.“ (für Dieter)<br><br>
+      <b>Tipp 3 (fast die Lösung):</b> „Schauen Sie sich das Kleingedruckte der Fotobox und die Aussage von Familie Krämer an.“ / „Was bedeutet das Gitter am Treppenaufgang?“
+    </div>
+  </details>
+</div>
+</body>
+</html>
