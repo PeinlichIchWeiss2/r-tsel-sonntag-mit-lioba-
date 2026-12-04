@@ -9,7 +9,7 @@ Hallo ChatGPT! Das ist die letzte Etappe des Krimi-Rätselspiels. Du übernimmst
 1. Texte **wortgenau** übernehmen, nichts umformulieren, kürzen oder ergänzen.
 2. **Design genau wie Etappe 2 und Etappe 4:** dunkle Ränder, Kopfzeile „POLIZEI MAYEN · SOKO DOM“ links und „AZ 17-1205“ rechts, große fette Überschriften, cremefarbene Karten, dunkelblaue Kartenüberschriften, roter Stempel, Seitenzahl unten rechts, unten links „NUR FÜR DEN DIENSTGEBRAUCH“.
 3. Nichts hervorheben, keine Pfeile, keine fetten Hinweise.
-4. **Keine Würfel abbilden.** Die echten Würfel klebe ich selbst auf die Kiste. Ein Würfelbild im PDF würde das Rätsel kaputt machen.
+4. **Keine Jahreszahl und keinen Liedtitel ergänzen.** Kein Notenblatt, keine Schallplatte, keine Musiker im Bild.
 5. Kein echtes Polizeiwappen, kein Bundesadler, keine echten Logos.
 
 **Ausgabe:** eine PDF-Datei mit 3 Seiten, A4 hochkant, druckfähig.
@@ -23,13 +23,13 @@ Roter Stempel: „SICHERGESTELLT“
 Überschrift: **DIE LEHRLINGSKISTE**
 
 **Karte BERICHT**, Text exakt:
-> Sonntag, 6. Dezember 2026. Hütte 17 erneut durchsucht. Die Holzkiste unter der Theke (Spur M9) ist mit einem dreistelligen Zahlenschloss gesichert. Laut Hermann Pütz ist sie über fünfzig Jahre alt und Teil des Nachlasses. Aufbrechen kommt deshalb nicht in Frage. Auf dem Deckel sind drei Holzwürfel festgeleimt. Die Kiste wurde unverändert sichergestellt und liegt Ihnen vor.
+> Sonntag, 6. Dezember 2026. Hütte 17 erneut durchsucht. Die Holzkiste unter der Theke (Spur M9) ist mit einem vierstelligen Zahlenschloss gesichert. Laut Hermann Pütz ist sie über fünfzig Jahre alt und Teil des Nachlasses. Aufbrechen kommt deshalb nicht in Frage. Die Kiste wurde unverändert sichergestellt und liegt Ihnen vor.
 
 **Karte VERNEHMUNG LUKAS BRAUER (FORTSETZUNG)**, Text exakt:
 > „Die Kiste? Die kriegen Sie nie auf. Der Code ist Papas Geburtsjahr. Viel Spaß beim Rechnen.“
 
 **Karte NACHVERNEHMUNG HERMANN PÜTZ**, Text exakt:
-> „Die Kiste hat Heinrich als Lehrling gebaut, da war er fünfzehn. Die Würfel obendrauf hab ich ihm geschnitzt, zum Gesellenbrief. Er konnte sich nie Zahlen merken, also hat er sich den Code mit den Würfeln gemerkt. Und er hat immer gesagt: ‚Was oben liegt, sieht jeder. Was zählt, liegt unten.‘ Den Spruch hat er später auch dem Lukas eingebläut, als der bei ihm in die Lehre ging. Den Code hat er nie geändert.“
+> „Die Kiste hat Heinrich als Lehrling gebaut. Er konnte sich nie Zahlen merken, also hat er sich den Code mit seinem Lieblingslied gemerkt: das Jahr, in dem es rausgekommen ist. Im selben Jahr hat er die Kiste gebaut, sagt er immer. Welches Lied? Das hat er in der Hütte rauf und runter gepfiffen, aber der Titel fällt mir nicht ein. Der Lukas kann es auswendig. Der hat es als Kind immer mitgesungen, und später, als er bei Heinrich in die Lehre ging, auch noch. Den Code hat Heinrich nie geändert.“
 
 **Karte AUFTRAG**, Text exakt:
 > 1. Öffnen Sie die Lehrlingskiste, ohne sie zu beschädigen.
@@ -37,7 +37,7 @@ Roter Stempel: „SICHERGESTELLT“
 >
 > Dies ist Ihr letzter Auftrag in dieser Sache.
 
-Gern ein Bildbanner oben wie in Etappe 4 (z. B. eine leere, abgeschlossene Weihnachtsmarkthütte am Abend). **Auf dem Banner keine Kiste, keine Würfel, keine goldene Figur.**
+Gern ein Bildbanner oben wie in Etappe 4 (z. B. eine leere, abgeschlossene Weihnachtsmarkthütte am Abend). **Auf dem Banner keine Kiste, keine goldene Figur, keine Musiker, keine Gitarre.**
 
 ---
 
@@ -85,7 +85,7 @@ Links ein leeres Feld für ein Passfoto (ca. 20 × 26 mm) mit dem Wort „Foto�
 
 **Rückseite**, Text exakt:
 > Besondere Fähigkeiten:
-> Bankkarten-Maßstab · Uhren, die vorgehen · Blindtipper-Code · Spiegelblick · Würfel von unten lesen
+> Bankkarten-Maßstab · Uhren, die vorgehen · Blindtipper-Code · Spiegelblick · Ohr für Liedermacher
 >
 > Gültig auf allen Weihnachtsmärkten, lebenslang.
 > Kein amtliches Dokument.
@@ -94,11 +94,11 @@ Links ein leeres Feld für ein Passfoto (ca. 20 × 26 mm) mit dem Wort „Foto�
 
 ## Kontrollliste (bitte am Ende jeden Punkt bestätigen)
 
-- [ ] Alle Texte wortgenau, besonders Hermanns Spruch: „Was oben liegt, sieht jeder. Was zählt, liegt unten.“
+- [ ] Alle Texte wortgenau, besonders Hermanns Aussage. Er nennt **keinen** Liedtitel und **keine** Jahreszahl.
 - [ ] Lukas sagt „Geburtsjahr“ (nicht ändern, das ist absichtlich eine Lüge).
-- [ ] Bericht sagt „dreistelligen Zahlenschloss“.
-- [ ] **Nirgends ein Würfel abgebildet**, keine Augenzahlen, kein Code, keine Zahl 526 oder Ähnliches.
-- [ ] Banner auf Seite 1 ohne Kiste, Würfel oder goldene Figur.
+- [ ] Bericht sagt „vierstelligen Zahlenschloss“.
+- [ ] Nirgends ein Liedtitel, eine Jahreszahl aus den 1970ern, ein Code oder Musik-Motiv.
+- [ ] Banner auf Seite 1 ohne Kiste, goldene Figur, Musiker oder Gitarre.
 - [ ] Tatzeit im Abschlussbericht: 21:47 Uhr.
 - [ ] Letzte Zeilen exakt: „Diesmal war es nicht der Gärtner.“ / „Es war der Lehrling.“
 - [ ] Ehrenausweis exakt 85,6 × 54 mm, Vorder- und Rückseite.
