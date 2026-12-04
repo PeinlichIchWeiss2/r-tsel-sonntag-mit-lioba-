@@ -26,9 +26,8 @@
 
 ## Vor dem Spiel erledigen
 
-- [ ] Noch offen bei ChatGPT und von mir zu prüfen: Notizbuch-Seite, Etappe 4 (2 Seiten), Karte „Inhalt der Lehrlingskiste“
 - [ ] Alles ausdrucken. Danach eine Bankkarte auf Blatt F3 legen: Sohle geteilt durch Karte ergibt etwa 3,4.
-- [ ] Notizbuch-Seite von ChatGPT ausdrucken (Etappe 1)
+- [ ] Notizbuch-Seite `Etappe1_Notizbuch_M10.pdf` mit in Umschlag 1
 - [ ] In Brief A die vertippte Zeile mit blauem Kuli durchstreichen
 - [ ] Etikett auf den kleinen Umschlag kleben, Brief B rein
 - [ ] Ehrenausweis ausschneiden, Vorder- und Rückseite zusammenkleben, Foto von ihr einkleben, wenn du eins hast

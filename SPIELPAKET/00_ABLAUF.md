@@ -12,7 +12,7 @@ Lukas Brauer wollte die wertvolle Figur seines Vaters heimlich an Grete von Asch
 | 1 · Tatort | zu Hause | Umschlag 1 (Akte und Notizbuch-Seite), Lineal, Stift | Uhr geht vor · Bankkarte als Maßstab | **21:47** · **Größe 44** · **eigener Schlüssel** · **Knebelknopf vom Dufflecoat** |
 | 2 · Markt | zu Hause | Umschlag 2 | Fotobox geht nach · Treppe gesperrt | **Lukas**. Gelogen hat Lukas. |
 | 3 · Werkstatt | zu Hause | Umschlag 3 mit kleinem Umschlag (Brief B) | blind getippt, eine Taste verrutscht | Brief von **Grete**, Übergabe an der **Lachenden Kreuzung** → losgehen |
-| 4 · Kreuzung | an der Lachenden Kreuzung | Umschlag 4 (in Prospekthülle), nur Seite 1 und 2 | Lukas lügt über den Unfall | Knopf: **ja** · Unfall: **nein** · Nikolaus: **in der Lehrlingskiste** → nach Hause |
+| 4 · Kreuzung | an der Lachenden Kreuzung | Umschlag 4 (in Prospekthülle) | Lukas lügt über den Unfall | Knopf: **ja** · Unfall: **nein** · Nikolaus: **in der Lehrlingskiste** → nach Hause |
 | 5 · Lehrlingskiste | zu Hause | Kiste und Umschlag 5. Nach der richtigen Figur: Abschlussbericht und Ehrenausweis | Lied aus Etappe 2 · Abdruck ist spiegelverkehrt | Code **1971** · dann von 5 Nikoläusen den mit Zeichen **E** |
 
 ## Codes und Zahlen
@@ -21,18 +21,22 @@ Lukas Brauer wollte die wertvolle Figur seines Vaters heimlich an Grete von Asch
 - Schuhgröße: 44 (43 bis 45 gelten lassen)
 
 ## Was du vorher von Hand machst
-1. **Notizbuch** (Etappe 1): macht ChatGPT als Foto-Seite (`AUFTRAG_AN_CHATGPT_Notizbuch.md`). Alternativ schreibst du diese Zeilen von Hand:
-   - Händlersitzung Mi 19 Uhr – Gage Nikolaus (Ferdi wird toben)
-   - Grete v. A. wieder angerufen. 8.000 für den Goldenen. NEIN!
-   - Lukas – Werkstatt. Nicht schon wieder.
-   - Hermann 5.000 → nach Weihnachten, versprochen!
-   - Wanduhr geht jeden Tag 1 Min. vor. Zuletzt gestellt: Fr. 20.11. abends. Batterie bald wechseln.
-   - Sägemehl kaufen · Blattgold bestellen
+1. **Notizbuch** (Etappe 1): `Etappe1_Notizbuch_M10.pdf` ausdrucken und in Umschlag 1 legen.
 2. **Brief A** (Etappe 3): die Zeile „Ojt Bszrt odz örofrt imromdovjzoh.“ mit blauem Kuli durchstreichen, aber lesbar lassen.
 3. **Brief B** in den kleinen Umschlag, das Etikett „Herrn Lukas Brauer – persönlich –“ draufkleben.
 4. **Requisiten** (Etappe 1): Seite 1 und 2 (Schuh und Karte) **nicht** verwenden. Den Rest ausschneiden, die Anleitungstexte wegschneiden.
 5. **Kiste** (Etappe 5): Aufkleber A–E unter die 5 Schoko-Nikoläuse, E heimlich markieren. Nikoläuse und die Karte „Inhalt der Lehrlingskiste“ rein, Schloss auf 1971, verdrehen, testen, verstecken. **Abschlussbericht und Ehrenausweis NICHT in die Kiste**, die behältst du bis zum Schluss.
-6. **Etappe 4:** Nur Seite 1 und 2 in Umschlag 4.
+6. **Etappe 5:** In Umschlag 5 kommt nur Seite 1 („Die Lehrlingskiste“). Seite 2 (Abschlussbericht) und Seite 3 (Ehrenausweis) behältst du.
+
+## Dateien in `1_Drucken/`
+- Etappe1_Tatort.pdf (7 S.) und Etappe1_Notizbuch_M10.pdf (1 S.) → Umschlag 1
+- Etappe1_Requisiten_ohne_Seite1-2.pdf → nur ab Seite 3
+- Etappe2_Spur_durch_den_Markt.pdf (11 S.) → Umschlag 2
+- Etappe3_Werkstatt_Lukas.pdf (6 S.) → Umschlag 3, Brief B in den kleinen Umschlag
+- Etappe4_Die_Attrappen.pdf (2 S.) → Umschlag 4
+- Etappe5_Die_Lehrlingskiste.pdf (3 S.) → S. 1 in Umschlag 5, S. 2–3 bei dir
+- Etappe5_Kiste_Karte_Inhalt.pdf (1 S.) → in die Kiste
+- Etappe5_Aufkleber_Nikolaeuse.pdf → bei 100 % drucken, unter die Nikoläuse
 
 ## Wichtige Regeln für dich
 - Antworte nur mit „Positiv“ oder „Negativ“ und gib Tipps erst, wenn sie hängt.
